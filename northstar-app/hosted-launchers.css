@@ -1,0 +1,50 @@
+[data-module-id="games-hub"] .ns-games-launch {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 18px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border, #50606b);
+  border-radius: 12px;
+  padding: clamp(16px, 3vw, 28px);
+  background: var(--panel2, #20303b);
+  color: var(--text, #ecf1f4);
+  text-decoration: none;
+}
+.ns-games-launch img { border-radius: 14px; }
+.ns-games-launch div { min-width: 0; }
+[data-module-id="games-hub"] .ns-games-launch h2 { margin: 0; font-size: 1.35rem; letter-spacing: normal; text-transform: none; }
+.ns-games-launch p, .ns-games-launch small { color: var(--muted, #b4c2cb); }
+.ns-games-launch p { margin: 6px 0 18px; }
+.ns-games-launch small { display: block; margin-top: 8px; }
+.ns-games-action, #scada-workbench-link.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ns-games-action { background: #f2cd83; color: #242018; }
+.ns-games-launch:hover, .ns-games-launch:focus-visible { outline: 2px solid var(--gold, #edc470); outline-offset: 2px; }
+.ns-module-tree a.ns-game-menu-link {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 7px 9px;
+  border-radius: 5px;
+  color: var(--text, #e5edf1);
+  font: inherit;
+  text-decoration: none;
+}
+.ns-module-tree a.ns-game-menu-link:hover, .ns-module-tree a.ns-game-menu-link:focus-visible { background: var(--theme-selected, var(--panel2, #284050)); }
+/* Long app names can wrap in the compact navigation rail. */
+#sideNav > .ns-main-app-link .nav-label {
+  white-space: normal;
+  overflow: visible;
+  line-height: 1.2;
+}

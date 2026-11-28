@@ -713,3 +713,5 @@ Engineering studio styling follows the [dashboard theme](packets/2026-11-07-arc-
 Checked-out outage forms now open a [document editor](packets/2026-11-14-outage-document-editor.md) with printable row formatting and images.
 
 - 2026-11-18: Added main-menu links and independent password access to existing SCADA Bench and Outage Manager workspaces. Public Site v38; 647 Python, 77 JS, focused access/browser checks passed. See packets/2026-11-18-standalone-tool-access.md.
+
+2026-11-28 | Hosted app launchers | Games now opens from a branded launch card in both dashboard views. Hosted menu links use dashboard theme colors and long app names wrap. Edge verified Games artwork and launcher visibility, Outage Manager label fit, and SCADA Bench visibility against installed assets using a simulated operator session.
