@@ -3,6 +3,7 @@ import copy
 import hashlib
 import importlib.util
 import json
+import math
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -96,7 +97,9 @@ class R013Tests(unittest.TestCase):
         command(s,'IS-G3','setpoint',5,'MW');advance(s,8)
         self.assertGreater(s.states['IS-G3']['activeMW'],4.9)
         self.assertEqual(s.states['IS-G4']['requestedMW'],1)
-        self.assertGreater(s.states['IS-G3']['currentA'],200)
+        unit=s.states['IS-G3']
+        terminal_kv=s.truth['electrical']['nodes']['IS-G3-TERMINAL']['voltageKVLL']
+        self.assertAlmostEqual(unit['currentA'],math.hypot(unit['activeMW'],unit['reactiveMvar'])*1000/(math.sqrt(3)*terminal_kv))
         for d in gens:command(s,d['equipmentId'],'stop',wait=.1)
         advance(s,18)
         self.assertTrue(all(s.states[d['equipmentId']]['sequenceState']=='STOPPED' for d in gens))
@@ -114,7 +117,7 @@ class R013Tests(unittest.TestCase):
 
     def test_common_600v_bus_l3_isolation_and_voltage_ratio(self):
         s=session()
-        self.assertEqual(s.model['revision'],2)
+        self.assertEqual(s.model['revision'],3)
         for i in [11,12,13]:
             self.assertEqual(s._device(f'IR-G{i}')['parameters']['bus'],'IR-B600')
             self.assertEqual(s._device(f'IR-52G{i}')['terminals'][1]['nodeId'],'IR-B600')

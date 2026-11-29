@@ -70,7 +70,7 @@ async function check() {
     await expectFolder(first);
     await page.getByRole('link',{name:'Outages',exact:true}).click();
     await expectFolder(first);
-    assert.deepEqual(await page.locator('#packageNav > a > span').allTextContents(),['Home','Outages','UWPC','Reports','Inbox']);
+    assert.deepEqual(await page.locator('#packageNav > a > span').allTextContents(),['Home','Outages','UWPC','Trainer','Reports','Inbox']);
     assert.ok(await page.getByLabel('Filter by site').isHidden());
     await page.getByRole('button',{name:'Advanced settings'}).click();
     assert.ok(await page.getByLabel('Filter by site').isVisible());

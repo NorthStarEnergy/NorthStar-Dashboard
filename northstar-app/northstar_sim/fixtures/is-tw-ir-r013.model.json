@@ -1,7 +1,7 @@
 {
   "schemaVersion": "northstar.switching-model.v1",
   "modelId": "SIM-IS-TW-IR-R013",
-  "revision": 2,
+  "revision": 3,
   "label": "Island / Twin / Iroquois \u2014 r013 draft",
   "synthetic": true,
   "siteId": null,
@@ -432,8 +432,18 @@
       ],
       "parameters": {
         "xPu": 0.08,
-        "ratedMVA": 40,
-        "tapCapable": false
+        "ratedMVA": 75,
+        "tapCapable": false,
+        "coolingRatingsMVA": [
+          45,
+          60,
+          75
+        ],
+        "nameplateKV": [
+          230,
+          115
+        ],
+        "normalTapMode": "manual"
       },
       "initialState": {
         "tap": 0,
@@ -442,7 +452,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -613,8 +624,18 @@
       ],
       "parameters": {
         "xPu": 0.08,
-        "ratedMVA": 40,
-        "tapCapable": false
+        "ratedMVA": 75,
+        "tapCapable": false,
+        "coolingRatingsMVA": [
+          45,
+          60,
+          75
+        ],
+        "nameplateKV": [
+          230,
+          115
+        ],
+        "normalTapMode": "manual"
       },
       "initialState": {
         "tap": 0,
@@ -623,7 +644,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -794,8 +816,19 @@
       ],
       "parameters": {
         "xPu": 0.08,
-        "ratedMVA": 40,
-        "tapCapable": false
+        "ratedMVA": 60,
+        "tapCapable": false,
+        "coolingRatingsMVA": [
+          30,
+          45,
+          60
+        ],
+        "nameplateKV": [
+          245,
+          12.5
+        ],
+        "normalTapMode": "manual",
+        "secondaryRatedA": 2770
       },
       "initialState": {
         "tap": 0,
@@ -804,7 +837,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -838,7 +872,8 @@
       ],
       "parameters": {
         "openDelayMs": 400,
-        "closeDelayMs": 800
+        "closeDelayMs": 800,
+        "busContinuousA": 3000
       },
       "initialState": {
         "position": "closed",
@@ -850,7 +885,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -976,8 +1012,19 @@
       ],
       "parameters": {
         "xPu": 0.08,
-        "ratedMVA": 40,
-        "tapCapable": false
+        "ratedMVA": 60,
+        "tapCapable": false,
+        "coolingRatingsMVA": [
+          30,
+          45,
+          60
+        ],
+        "nameplateKV": [
+          245,
+          12.5
+        ],
+        "normalTapMode": "manual",
+        "secondaryRatedA": 2770
       },
       "initialState": {
         "tap": 0,
@@ -986,7 +1033,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1020,7 +1068,8 @@
       ],
       "parameters": {
         "openDelayMs": 400,
-        "closeDelayMs": 800
+        "closeDelayMs": 800,
+        "busContinuousA": 3000
       },
       "initialState": {
         "position": "closed",
@@ -1032,7 +1081,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1110,7 +1160,8 @@
       ],
       "parameters": {
         "openDelayMs": 400,
-        "closeDelayMs": 800
+        "closeDelayMs": 800,
+        "meteredBranch": "IS-LINE1"
       },
       "initialState": {
         "position": "closed",
@@ -1122,7 +1173,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "unresolved",
@@ -1156,14 +1208,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 315
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1237,8 +1291,12 @@
       ],
       "parameters": {
         "xPu": 0.08,
-        "ratedMVA": 40,
-        "tapCapable": false
+        "ratedMVA": 24,
+        "tapCapable": false,
+        "nameplateKV": [
+          120,
+          12.5
+        ]
       },
       "initialState": {
         "tap": 0,
@@ -1247,7 +1305,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1339,7 +1398,8 @@
       ],
       "parameters": {
         "openDelayMs": 400,
-        "closeDelayMs": 800
+        "closeDelayMs": 800,
+        "meteredBranch": "IS-LINE2"
       },
       "initialState": {
         "position": "closed",
@@ -1351,7 +1411,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "unresolved",
@@ -1385,14 +1446,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 315
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1467,7 +1530,11 @@
       "parameters": {
         "xPu": 0.08,
         "ratedMVA": 40,
-        "tapCapable": false
+        "tapCapable": false,
+        "nameplateKV": [
+          120,
+          12.5
+        ]
       },
       "initialState": {
         "tap": 0,
@@ -1476,7 +1543,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1635,7 +1703,8 @@
       "parameters": {
         "openDelayMs": 400,
         "closeDelayMs": 800,
-        "station": "TF"
+        "station": "TF",
+        "meteredBranch": "TF-LINE1"
       },
       "initialState": {
         "position": "closed",
@@ -1647,7 +1716,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1681,14 +1751,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 1060
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1764,7 +1836,8 @@
       "parameters": {
         "openDelayMs": 400,
         "closeDelayMs": 800,
-        "station": "TF"
+        "station": "TF",
+        "meteredBranch": "TF-LINE2"
       },
       "initialState": {
         "position": "closed",
@@ -1776,7 +1849,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1810,14 +1884,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 1060
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1941,7 +2017,8 @@
       "parameters": {
         "openDelayMs": 400,
         "closeDelayMs": 800,
-        "station": "IR"
+        "station": "IR",
+        "meteredBranch": "IR-LINE1"
       },
       "initialState": {
         "position": "closed",
@@ -1953,7 +2030,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -1987,14 +2065,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 1060
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -2020,7 +2100,8 @@
       "parameters": {
         "openDelayMs": 400,
         "closeDelayMs": 800,
-        "station": "IR"
+        "station": "IR",
+        "meteredBranch": "IR-LINE2"
       },
       "initialState": {
         "position": "closed",
@@ -2032,7 +2113,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -2066,14 +2148,16 @@
         }
       ],
       "parameters": {
-        "xPu": 0.025
+        "xPu": 0.025,
+        "circuitLimitA": 1060
       },
       "initialState": {
         "healthy": true
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "verification": {
         "status": "source-qualified-draft",
@@ -2400,7 +2484,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -2438,7 +2523,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -2530,7 +2616,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -2568,7 +2655,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -2660,7 +2748,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -2698,7 +2787,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -2790,7 +2880,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -2828,7 +2919,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -2920,7 +3012,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 13
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -2958,7 +3051,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3048,7 +3142,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 13
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3086,7 +3181,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3176,7 +3272,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 13
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3214,7 +3311,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3304,7 +3402,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 13
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3342,7 +3441,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3432,7 +3532,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 13
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3470,7 +3571,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3560,7 +3662,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3598,7 +3701,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3688,7 +3792,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3726,7 +3831,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3816,7 +3922,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3854,7 +3961,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -3944,7 +4052,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -3982,7 +4091,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4072,7 +4182,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4110,7 +4221,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4200,7 +4312,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4238,7 +4351,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4328,7 +4442,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4366,7 +4481,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4456,7 +4572,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4494,7 +4611,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4584,7 +4702,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 12
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4622,7 +4741,8 @@
       },
       "sourceRefs": [
         "r013",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4714,7 +4834,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 0.6
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4753,7 +4874,8 @@
       "sourceRefs": [
         "r013",
         "user-20261105-600v",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4845,7 +4967,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 0.6
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -4884,7 +5007,8 @@
       "sourceRefs": [
         "r013",
         "user-20261105-600v",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -4976,7 +5100,8 @@
         "blackStartCapable": false,
         "startSeconds": 6,
         "stopSeconds": 5,
-        "sourcePage": "r013 recovered drawing; no native display binding"
+        "sourcePage": "r013 recovered drawing; no native display binding",
+        "nameplateKV": 0.6
       },
       "initialState": {
         "sequenceState": "STOPPED",
@@ -5015,7 +5140,8 @@
       "sourceRefs": [
         "r013",
         "user-20261105-600v",
-        "assumptions"
+        "assumptions",
+        "flc-c07-rev02"
       ],
       "controlBlocked": false,
       "sourceDetails": {
@@ -5631,6 +5757,10 @@
     {
       "sourceId": "r013",
       "description": "Recovered IR-Visual-Demo-r013; conceptual SOP grouping, not as-built verified."
+    },
+    {
+      "sourceId": "flc-c07-rev02",
+      "description": "FLC-2.1-C-07 Rev 02, 2025-04-16, pp. 4\u20138. Equipment ratings, cooling stages, circuit limits and normal tap control mode."
     },
     {
       "sourceId": "assumptions",

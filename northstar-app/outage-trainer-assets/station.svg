@@ -1,0 +1,1456 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3642.5" height="2600" viewBox="0 0 3642.5 2600">
+  <rect width="2200" height="1550" fill="#101b26" transform="scale(1.55 2)" />
+  <rect data-area="Iroquois Falls CTS" x="62" y="230" width="3282.9" height="1020" rx="5" fill="none" stroke="#91a5b6" stroke-width="1.2" data-station-frame="CTS" />
+  <rect data-area="Twin Falls GS" x="744" y="1430" width="961" height="730" rx="5" fill="none" stroke="#91a5b6" stroke-width="1.2" data-station-frame="Twin Falls" />
+  <rect data-area="Iroquois Falls GS" x="1953" y="1430" width="1348.5" height="994" rx="5" fill="none" stroke="#91a5b6" stroke-width="1.2" data-station-frame="Iroquois Falls" />
+  <text x="47.692" y="100" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="29" text-anchor="start">IROQUOIS FALLS / ABITIBI</text>
+  <text x="47.692" y="156" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="start">Electrical overview  /  Layout review r013</text>
+  <path d="M 30.76923076923077 103.0 H 2130.0" stroke="#75c5d4" stroke-width="0.6" fill="none" transform="scale(1.55 2)" />
+  <text x="88.075" y="298" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" font-weight="600">CTS</text>
+  <g data-jump="CTS" role="button" tabindex="0" aria-label="Open CTS station view"><rect x="3306.9" y="232" width="36" height="36" rx="4"/><text x="3324.9" y="259" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#e4edf5">↗</text></g>
+  <g data-conductors="">
+    <path d="M537.943925 125 V159" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="GRID230" />
+    <path d="M537.943925 173 V190" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-A1" />
+    <path d="M 117.38317757009345 190.0 H 1612.314049586777" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" transform="scale(1.55 2)" />
+    <path d="M117.383178 190 V239" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-A1" />
+    <path d="M117.383178 251 V276" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T4-ISO" />
+    <path d="M117.383178 290 V312" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T4-HV" />
+    <path d="M117.383178 368 V458" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T4-LV" />
+    <path d="M117.383178 472 V530" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-M1" />
+    <path d="M299.065421 190 V239" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-A1" />
+    <path d="M299.065421 251 V276" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T7-ISO" />
+    <path d="M299.065421 290 V312" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T7-HV" />
+    <path d="M299.065421 368 V458" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T7-LV" />
+    <path d="M299.065421 472 V530" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-M1" />
+    <path d="M816.074766 190 V239" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-A1" />
+    <path d="M816.074766 251 V276" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T8-ISO" />
+    <path d="M816.074766 290 V312" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T8-HV" />
+    <path d="M816.074766 368 V458" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T8-LV" />
+    <path d="M816.074766 472 V530" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T8LV" />
+    <path d="M1612.31405 190 V239" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-A1" />
+    <path d="M1612.31405 251 V276" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T9-ISO" />
+    <path d="M1612.31405 290 V312" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T9-HV" />
+    <path d="M1612.31405 368 V458" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="T9-LV" />
+    <path d="M1612.31405 472 V530" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T9LV" />
+    <path d="M 117.38317757009345 530.0 H 299.06542056074767" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-M1" transform="scale(1.55 2)" />
+    <path d="M117.383178 530 V599" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-M1" />
+    <path d="M117.383178 611 V659" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-L1-CTS" data-line="IS-LINE1" />
+    <path d="M117.383178 659 V708" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-L1-HV" data-line="IS-LINE1" />
+    <path d="M117.383178 722 V730" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T1-PRIMARY" />
+    <path d="M299.065421 530 V599" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-M1" />
+    <path d="M299.065421 611 V659" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-L2-CTS" data-line="IS-LINE2" />
+    <path d="M299.065421 659 V708" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-L2-HV" data-line="IS-LINE2" />
+    <path d="M299.065421 722 V730" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T2-PRIMARY" />
+    <path d="M 117.38317757009345 730.0 V 792.0" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T1-PRIMARY" />
+    <path d="M 299.06542056074767 730.0 V 792.0" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T2-PRIMARY" />
+    <path d="M117.383178 848 V880 H60.186916" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T1-SECONDARY" data-line="IS-T1-B1" />
+    <path d="M60.186916 880 V910" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B1" data-line="IS-T1-B1" />
+    <path d="M299.065421 848 V868" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-T2-SECONDARY" />
+    <path d="M299.065421 882 V890 H356.261682 V910" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B2" />
+    <path d="M81.046729 910.0 V930" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B1" />
+    <path d="M81.046729 944 V960" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-G1-TERMINAL" />
+    <path d="M153.719626 910.0 V930" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B1" />
+    <path d="M153.719626 944 V960" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-G2-TERMINAL" />
+    <path d="M262.728972 910.0 V930" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B2" />
+    <path d="M262.728972 944 V960" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-G3-TERMINAL" />
+    <path d="M335.401869 910.0 V930" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-B2" />
+    <path d="M335.401869 944 V960" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IS-G4-TERMINAL" />
+    <path d="M 619.0654205607477 530.0 H 1059.4392523364486" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T8LV" transform="scale(1.55 2)" />
+    <path d="M 1310.3305785123966 530.0 H 1871.1570247933885" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T9LV" transform="scale(1.55 2)" />
+    <path d="M1059.439252 530.0 H1176.084915" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T8LV" />
+    <path d="M1193.684915 530.0 H1310.330579" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T9LV" />
+    <path d="M619.065421 530 V598" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T8LV" />
+    <path d="M619.065421 612 V650.0 H 933.1214953271028 M 953.981308411215 650.0 H 1295.9504132231405 V720" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-L1-CTS" data-line="IR-LINE1" />
+    <path d="M1295.950413 720 V790" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" data-line="IR-LINE1" />
+    <path d="M 1295.9504132231405 790.0 H 1641.0743801652893" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" transform="scale(1.55 2)" />
+    <path d="M943.551402 530 V598" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T8LV" />
+    <path d="M943.551402 612 V690.0 H 520.5607476635514 V720" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-L2-CTS" data-line="TF-LINE2" />
+    <path d="M520.560748 720 V744" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-L2-GS" data-line="TF-LINE2" />
+    <path d="M520.560748 758 V790" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B2" />
+    <path d="M 520.5607476635514 790.0 H 775.5140186915887" stroke="#75c5d4" stroke-width="3" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B2" />
+    <path d="M1439.752066 530 V598" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T9LV" />
+    <path d="M1439.752066 612 V670.0 H 1308.892561983471 M 1283.0082644628098 670.0 H 1059.4392523364486 V720" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-L1-CTS" data-line="TF-LINE1" />
+    <path d="M1059.439252 720 V744" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-L1-GS" data-line="TF-LINE1" />
+    <path d="M1059.439252 758 V790" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M 827.6635514018692 790.0 H 1059.4392523364486" stroke="#75c5d4" stroke-width="3" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M1871.157025 530 V598" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="CTS-T9LV" />
+    <path d="M1871.157025 612 V690.0 H 2086.8595041322315 V720" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-L2-CTS" data-line="IR-LINE2" />
+    <path d="M2086.859504 720 V790" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" data-line="IR-LINE2" />
+    <path d="M 1712.9752066115702 790.0 H 2086.8595041322315" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" transform="scale(1.55 2)" />
+    <g data-crossing="no-connection" aria-label="Line crossing, no connection" transform="scale(1.55 2)">
+      <path d="M 933.1214953271028 650.0 C 933.1214953271028 636.0 953.981308411215 636.0 953.981308411215 650.0" fill="none" stroke="#101b26" stroke-width="7" />
+      <path d="M 933.1214953271028 650.0 C 933.1214953271028 636.0 953.981308411215 636.0 953.981308411215 650.0" stroke="#75c5d4" stroke-width="1.8" fill="none" data-bus-node="IR-L1-CTS" data-line="IR-LINE1" />
+    </g>
+    <g data-crossing="no-connection" aria-label="Line crossing, no connection" transform="scale(1.55 2)">
+      <path d="M 1283.0082644628098 670.0 C 1283.0082644628098 656.0 1308.892561983471 656.0 1308.892561983471 670.0" fill="none" stroke="#101b26" stroke-width="7" />
+      <path d="M 1283.0082644628098 670.0 C 1283.0082644628098 656.0 1308.892561983471 656.0 1308.892561983471 670.0" stroke="#75c5d4" stroke-width="1.8" fill="none" data-bus-node="TF-L1-CTS" data-line="TF-LINE1" />
+    </g>
+    <path d="M579.663551 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B2" />
+    <path d="M579.663551 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-G4-TERMINAL" />
+    <path d="M704.822430 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B2" />
+    <path d="M704.822430 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-G5-TERMINAL" />
+    <path d="M859.339563 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M859.339563 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-G1-TERMINAL" />
+    <path d="M932.348910 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M932.348910 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-G2-TERMINAL" />
+    <path d="M1015.788162 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M1015.788162 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-G3-TERMINAL" />
+    <path d="M1332.188430 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1332.188430 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G1-TERMINAL" />
+    <path d="M1396.899174 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1396.899174 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G2-TERMINAL" />
+    <path d="M1461.609917 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1461.609917 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G3-TERMINAL" />
+    <path d="M1526.320661 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1526.320661 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G4-TERMINAL" />
+    <path d="M1603.973553 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1603.973553 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G5-TERMINAL" />
+    <path d="M1754.677686 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" />
+    <path d="M1754.677686 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G6-TERMINAL" />
+    <path d="M1832.330579 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" />
+    <path d="M1832.330579 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G7-TERMINAL" />
+    <path d="M1909.983471 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" />
+    <path d="M1909.983471 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G8-TERMINAL" />
+    <path d="M1987.636363 790.0 V810" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" />
+    <path d="M1987.636363 824 V840" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G9-TERMINAL" />
+    <path d="M1783.438017 985.0 V995" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B600" />
+    <path d="M1783.438017 1009 V1025" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G11-TERMINAL" />
+    <path d="M1899.917355 985.0 V995" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B600" />
+    <path d="M1899.917355 1009 V1025" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G12-TERMINAL" />
+    <path d="M2016.396694 985.0 V995" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B600" />
+    <path d="M2016.396694 1009 V1025" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-G13-TERMINAL" />
+    <path d="M775.514019 790.0 H792.788785" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B2" />
+    <path d="M810.388785 790.0 H827.663551" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="TF-B1" />
+    <path d="M1641.07438 790.0 H1668.224793" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B1" />
+    <path d="M1685.824793 790.0 H1712.975207" stroke="#75c5d4" stroke-width="1.8" fill="none" transform="scale(1.55 2)" data-bus-node="IR-B2" />
+    <g data-user-confirmed-route="IR-600V" transform="scale(1.55 2)">
+      <path d="M2086.859504 790 H2130 V838" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M2130 852 V902" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-L3-TX-HV" />
+      <path d="M2130 958 V985" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B600" />
+      <circle cx="1770.495867768595" cy="985" r="3" fill="#75c5d4" data-bus-node="IR-B600" />
+      <circle cx="1899.9173553719008" cy="985" r="3" fill="#75c5d4" data-bus-node="IR-B600" />
+      <circle cx="2029.3388429752067" cy="985" r="3" fill="#75c5d4" data-bus-node="IR-B600" />
+      <circle cx="2086.8595041322315" cy="790" r="3" fill="#75c5d4" data-bus-node="IR-B2" />
+    </g>
+  </g>
+  <g data-device="A1L93" tabindex="0" role="button" aria-label="A1L93 details" transform="translate(93.813 166)" data-marker-x="719.0" data-marker-y="149.0" data-station="CTS">
+    <title>A1L93 - click for details</title>
+    <rect x="724.0" y="150.0" width="32" height="32" fill="#101b26" />
+    <rect x="724.0" y="150.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="718" y="144" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(740.0 166.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="GRID230" />
+      <path d="M22 0 H31" data-bus-node="CTS-A1" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="GRID230" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" />
+    </g>
+    <text x="766.0" y="170.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">A1L93</text>
+  </g>
+  <text x="2554.81" y="392" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" data-inspect-node="CTS-A1" role="button" tabindex="0" cursor="pointer">A1</text>
+  <g data-device="T4-HV" tabindex="0" role="button" aria-label="52-T4HV details" transform="translate(1.944 321.0)" data-marker-x="159.0" data-marker-y="228.0" data-station="CTS">
+    <title>52-T4HV - click for details</title>
+    <rect x="164.0" y="229.0" width="32" height="32" fill="#101b26" />
+    <rect x="164.0" y="229.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="223" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(180.0 245.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T4-ISO" />
+      <path d="M22 0 H31" data-bus-node="T4-HV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T4-ISO" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T4-HV" />
+    </g>
+    <text x="206.0" y="249.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T4HV</text>
+  </g>
+  <g data-device="T4" tabindex="0" role="button" aria-label="T4 details" transform="translate(1.944 340)" data-marker-x="159.0" data-marker-y="323.0" data-station="CTS">
+    <title>T4 - click for details</title>
+    <rect x="150" y="310" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="318" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(180.0 340.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="T4-HV" />
+      <path d="M0 -56 V-10" data-bus-node="T4-HV" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="T4-LV" />
+      <path d="M0 56 V10" data-bus-node="T4-LV" />
+    </g>
+    <text x="208.0" y="335.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">T4</text>
+    <text x="208.0" y="360.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">230 / 115 kV</text>
+  </g>
+  <g data-device="T4-LV" tabindex="0" role="button" aria-label="89-52-T4-LV details" transform="translate(1.944 465)" data-marker-x="159.0" data-marker-y="448.0" data-station="CTS">
+    <title>89-52-T4-LV - click for details</title>
+    <rect x="164.0" y="449.0" width="32" height="32" fill="#101b26" />
+    <rect x="164.0" y="449.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="443" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="circuit-switcher" transform="translate(180.0 465.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T4-LV" />
+      <path class="node-shape" d="M22 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-M1" />
+      <rect class="node-shape" x="-22" y="-22" width="44" height="44" rx="1" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="0" cy="0" r="16" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-22 0h44" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T4-LV" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-M1" />
+    </g>
+    <text x="206.0" y="469.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-52-T4-LV</text>
+  </g>
+  <g data-device="T7-HV" tabindex="0" role="button" aria-label="52-T7HV details" transform="translate(13.551 321.0)" data-marker-x="429.0" data-marker-y="228.0" data-station="CTS">
+    <title>52-T7HV - click for details</title>
+    <rect x="434.0" y="229.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="229.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="223" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(450.0 245.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T7-ISO" />
+      <path d="M22 0 H31" data-bus-node="T7-HV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T7-ISO" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T7-HV" />
+    </g>
+    <text x="476.0" y="249.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T7HV</text>
+  </g>
+  <g data-device="T7" tabindex="0" role="button" aria-label="T7 details" transform="translate(13.551 340)" data-marker-x="429.0" data-marker-y="323.0" data-station="CTS">
+    <title>T7 - click for details</title>
+    <rect x="420" y="310" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="318" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(450.0 340.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="T7-HV" />
+      <path d="M0 -56 V-10" data-bus-node="T7-HV" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="T7-LV" />
+      <path d="M0 56 V10" data-bus-node="T7-LV" />
+    </g>
+    <text x="478.0" y="335.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">T7</text>
+    <text x="478.0" y="360.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">230 / 115 kV</text>
+  </g>
+  <g data-device="T7-LV" tabindex="0" role="button" aria-label="89-52-T7-LV details" transform="translate(13.551 465)" data-marker-x="429.0" data-marker-y="448.0" data-station="CTS">
+    <title>89-52-T7-LV - click for details</title>
+    <rect x="434.0" y="449.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="449.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="443" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="circuit-switcher" transform="translate(450.0 465.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T7-LV" />
+      <path class="node-shape" d="M22 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-M1" />
+      <rect class="node-shape" x="-22" y="-22" width="44" height="44" rx="1" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="0" cy="0" r="16" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-22 0h44" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T7-LV" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-M1" />
+    </g>
+    <text x="476.0" y="469.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-52-T7-LV</text>
+  </g>
+  <g data-device="T8-HV" tabindex="0" role="button" aria-label="52-T8HV details" transform="translate(284.916 321.0)" data-marker-x="959.0" data-marker-y="228.0" data-station="CTS">
+    <title>52-T8HV - click for details</title>
+    <rect x="964.0" y="229.0" width="32" height="32" fill="#101b26" />
+    <rect x="964.0" y="229.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="958" y="223" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(980.0 245.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T8-ISO" />
+      <path d="M22 0 H31" data-bus-node="T8-HV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T8-ISO" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T8-HV" />
+    </g>
+    <text x="1006.0" y="249.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T8HV</text>
+  </g>
+  <g data-device="T8" tabindex="0" role="button" aria-label="T8 details" transform="translate(284.916 340)" data-marker-x="959.0" data-marker-y="323.0" data-station="CTS">
+    <title>T8 - click for details</title>
+    <rect x="950" y="310" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="958" y="318" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(980.0 340.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="T8-HV" />
+      <path d="M0 -56 V-10" data-bus-node="T8-HV" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="T8-LV" />
+      <path d="M0 56 V10" data-bus-node="T8-LV" />
+    </g>
+    <text x="1008.0" y="335.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">T8</text>
+    <text x="1008.0" y="360.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">245 / 12.5 kV</text>
+  </g>
+  <g data-device="T8-LV" tabindex="0" role="button" aria-label="52-T8LV details" transform="translate(284.916 465)" data-marker-x="959.0" data-marker-y="448.0" data-station="CTS">
+    <title>52-T8LV - click for details</title>
+    <rect x="964.0" y="449.0" width="32" height="32" fill="#101b26" />
+    <rect x="964.0" y="449.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="958" y="443" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(980.0 465.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T8-LV" />
+      <path d="M22 0 H31" data-bus-node="CTS-T8LV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T8-LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T8LV" />
+    </g>
+    <text x="1006.0" y="469.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T8LV</text>
+  </g>
+  <g data-device="T9-HV" tabindex="0" role="button" aria-label="52-T9HV details" transform="translate(989.087 321.0)" data-marker-x="1489.0" data-marker-y="228.0" data-station="CTS">
+    <title>52-T9HV - click for details</title>
+    <rect x="1494.0" y="229.0" width="32" height="32" fill="#101b26" />
+    <rect x="1494.0" y="229.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1488" y="223" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1510.0 245.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T9-ISO" />
+      <path d="M22 0 H31" data-bus-node="T9-HV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T9-ISO" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T9-HV" />
+    </g>
+    <text x="1536.0" y="249.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T9HV</text>
+  </g>
+  <g data-device="T9" tabindex="0" role="button" aria-label="T9 details" transform="translate(989.087 340)" data-marker-x="1489.0" data-marker-y="323.0" data-station="CTS">
+    <title>T9 - click for details</title>
+    <rect x="1480" y="310" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1488" y="318" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1510.0 340.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="T9-HV" />
+      <path d="M0 -56 V-10" data-bus-node="T9-HV" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="T9-LV" />
+      <path d="M0 56 V10" data-bus-node="T9-LV" />
+    </g>
+    <text x="1538.0" y="335.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">T9</text>
+    <text x="1538.0" y="360.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">245 / 12.5 kV</text>
+  </g>
+  <g data-device="T9-LV" tabindex="0" role="button" aria-label="52-T9LV details" transform="translate(989.087 465)" data-marker-x="1489.0" data-marker-y="448.0" data-station="CTS">
+    <title>52-T9LV - click for details</title>
+    <rect x="1494.0" y="449.0" width="32" height="32" fill="#101b26" />
+    <rect x="1494.0" y="449.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1488" y="443" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1510.0 465.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="T9-LV" />
+      <path d="M22 0 H31" data-bus-node="CTS-T9LV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T9-LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T9LV" />
+    </g>
+    <text x="1536.0" y="469.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T9LV</text>
+  </g>
+  <text x="265.383" y="1020" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="start" data-inspect-node="CTS-M1" role="button" tabindex="0" cursor="pointer">M1 · 115 kV</text>
+  <g data-device="CS1" tabindex="0" role="button" aria-label="CS1 details" transform="translate(1.944 605)" data-marker-x="159.0" data-marker-y="588.0" data-station="CTS">
+    <title>CS1 - click for details</title>
+    <rect x="164.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="164.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="circuit-switcher" transform="translate(180.0 605.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-M1" />
+      <path class="node-shape" d="M22 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="IS-L1-CTS" />
+      <rect class="node-shape device-open" x="-22" y="-22" width="44" height="44" rx="1" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="0" cy="0" r="16" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M0 -22v44" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-M1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-L1-CTS" />
+    </g>
+    <text x="206.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CS1</text>
+  </g>
+  <text x="202.804" y="1270" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="start" data-model-device="IS-LINE1" role="button" tabindex="0" cursor="pointer">IS L1</text>
+  <g data-device="CS2" tabindex="0" role="button" aria-label="CS2 details" transform="translate(13.551 605)" data-marker-x="429.0" data-marker-y="588.0" data-station="CTS">
+    <title>CS2 - click for details</title>
+    <rect x="434.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="circuit-switcher" transform="translate(450.0 605.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-M1" />
+      <path class="node-shape" d="M22 0h16" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="IS-L2-CTS" />
+      <rect class="node-shape device-open" x="-22" y="-22" width="44" height="44" rx="1" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="0" cy="0" r="16" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M0 -22v44" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-M1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-L2-CTS" />
+    </g>
+    <text x="476.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CS2</text>
+  </g>
+  <text x="484.411" y="1270" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="start" data-model-device="IS-LINE2" role="button" tabindex="0" cursor="pointer">IS L2</text>
+  <rect x="62" y="1380" width="558" height="866" rx="4" fill="none" stroke="#91a5b6" stroke-width="1.2" data-area="Island Falls GS" data-station-frame="Island Falls" />
+  <text x="234.093" y="1510" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" font-weight="600">Island Falls</text>
+  <g data-jump="Island Falls" role="button" tabindex="0" aria-label="Open Island Falls station view"><rect x="582" y="1382" width="36" height="36" rx="4"/><text x="600" y="1409" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#e4edf5">↗</text></g>
+  <g data-device="IS-L1-HV" tabindex="0" role="button" aria-label="IS 52-L1 HV details" transform="translate(1.944 715)" data-marker-x="159.0" data-marker-y="698.0" data-station="Island Falls">
+    <title>IS 52-L1 HV - click for details</title>
+    <rect x="164.0" y="699.0" width="32" height="32" fill="#101b26" />
+    <rect x="164.0" y="699.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="693" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(180.0 715.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-L1-HV" />
+      <path d="M22 0 H31" data-bus-node="IS-T1-PRIMARY" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-L1-HV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-T1-PRIMARY" />
+    </g>
+    <text x="206.0" y="719.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS 52-L1 HV</text>
+  </g>
+  <g data-device="IS-L2-HV" tabindex="0" role="button" aria-label="IS 52-L2 HV details" transform="translate(13.551 715)" data-marker-x="429.0" data-marker-y="698.0" data-station="Island Falls">
+    <title>IS 52-L2 HV - click for details</title>
+    <rect x="434.0" y="699.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="699.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="693" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(450.0 715.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-L2-HV" />
+      <path d="M22 0 H31" data-bus-node="IS-T2-PRIMARY" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-L2-HV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-T2-PRIMARY" />
+    </g>
+    <text x="476.0" y="719.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS 52-L2 HV</text>
+  </g>
+  <g data-device="IS-T1" tabindex="0" role="button" aria-label="IS-T1 details" transform="translate(1.944 820)" data-marker-x="159.0" data-marker-y="803.0" data-station="Island Falls">
+    <title>IS-T1 - click for details</title>
+    <rect x="150" y="790" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="798" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(180.0 820.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="IS-T1-PRIMARY" />
+      <path d="M0 -56 V-10" data-bus-node="IS-T1-PRIMARY" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="IS-T1-SECONDARY" />
+      <path d="M0 56 V10" data-bus-node="IS-T1-SECONDARY" />
+    </g>
+    <text x="208.0" y="815.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS-T1</text>
+    <text x="208.0" y="840.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">115 / 12.5 kV</text>
+  </g>
+  <g data-device="IS-T2" tabindex="0" role="button" aria-label="IS-T2 details" transform="translate(13.551 820)" data-marker-x="429.0" data-marker-y="803.0" data-station="Island Falls">
+    <title>IS-T2 - click for details</title>
+    <rect x="420" y="790" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="798" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(450.0 820.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="IS-T2-PRIMARY" />
+      <path d="M0 -56 V-10" data-bus-node="IS-T2-PRIMARY" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="IS-T2-SECONDARY" />
+      <path d="M0 56 V10" data-bus-node="IS-T2-SECONDARY" />
+    </g>
+    <text x="478.0" y="815.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS-T2</text>
+    <text x="478.0" y="840.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">115 / 12.5 kV</text>
+  </g>
+  <g data-device="IS-L2-LV" tabindex="0" role="button" aria-label="IS 52-L2 LV details" transform="translate(13.551 875)" data-marker-x="429.0" data-marker-y="858.0" data-station="Island Falls">
+    <title>IS 52-L2 LV - click for details</title>
+    <rect x="434.0" y="859.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="859.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="853" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(450.0 875.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-T2-SECONDARY" />
+      <path d="M22 0 H31" data-bus-node="IS-B2" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-T2-SECONDARY" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B2" />
+    </g>
+    <text x="476.0" y="879.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS 52-L2 LV</text>
+  </g>
+  <g data-device="IS-B1" tabindex="0" role="button" aria-label="IS Bus 1 (B1) details" data-marker-x="63.009345794392516" data-marker-y="899.0" data-station="Island Falls" transform="scale(1.55 2)">
+    <title>IS Bus 1 (B1) - click for details</title>
+    <path d="M 60.18691588785047 910.0 H 157.7570093457944" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B1" />
+    <text x="77.00934579439252" y="902" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(77.00934579439252 902) scale(0.6451612903225806 0.5) translate(-77.00934579439252 -902)">B1 · 12 kV</text>
+  </g>
+  <g data-device="IS-B2" tabindex="0" role="button" aria-label="IS Bus 2 (B2) details" data-marker-x="351.0" data-marker-y="910.0" data-station="Island Falls" transform="scale(1.55 2)">
+    <title>IS Bus 2 (B2) - click for details</title>
+    <path d="M 258.69158878504675 910.0 H 356.2616822429907" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B2" />
+    <text x="365" y="913" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(365 913) scale(0.6451612903225806 0.5) translate(-365 -913)">B2 · 12 kV</text>
+  </g>
+  <g data-device="IS-G1-52" tabindex="0" role="button" aria-label="IS 52-G1 details" transform="translate(5.6219 935)" data-marker-x="99.0" data-marker-y="922.0" data-station="Island Falls">
+    <title>IS 52-G1 - click for details</title>
+    <rect x="104.0" y="923.0" width="32" height="32" fill="#101b26" />
+    <rect x="104.0" y="923.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="98" y="917" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(120.0 939.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-B1" />
+      <path d="M22 0 H31" data-bus-node="IS-G1-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G1-TERMINAL" />
+    </g>
+    <text x="125.0" y="986.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G1</text>
+  </g>
+  <g data-device="IS-G1" tabindex="0" role="button" aria-label="IS G1 details" transform="translate(5.6219 968)" data-marker-x="99.0" data-marker-y="963.0" data-station="Island Falls">
+    <title>IS G1 - click for details</title>
+    <rect x="101.0" y="961.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="98" y="958" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(120.0 980.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IS-G1-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IS-G1-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G1-TERMINAL" />
+    </g>
+    <text x="120.0" y="1022.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G1</text>
+  </g>
+  <g data-device="IS-G2-52" tabindex="0" role="button" aria-label="IS 52-G2 details" transform="translate(-1.7349 935)" data-marker-x="219.0" data-marker-y="922.0" data-station="Island Falls">
+    <title>IS 52-G2 - click for details</title>
+    <rect x="224.0" y="923.0" width="32" height="32" fill="#101b26" />
+    <rect x="224.0" y="923.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="218" y="917" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(240.0 939.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-B1" />
+      <path d="M22 0 H31" data-bus-node="IS-G2-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G2-TERMINAL" />
+    </g>
+    <text x="245.0" y="986.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G2</text>
+  </g>
+  <g data-device="IS-G2" tabindex="0" role="button" aria-label="IS G2 details" transform="translate(-1.7349 968)" data-marker-x="219.0" data-marker-y="963.0" data-station="Island Falls">
+    <title>IS G2 - click for details</title>
+    <rect x="221.0" y="961.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="218" y="958" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(240.0 980.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IS-G2-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IS-G2-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G2-TERMINAL" />
+    </g>
+    <text x="240.0" y="1022.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G2</text>
+  </g>
+  <g data-device="IS-G3-52" tabindex="0" role="button" aria-label="IS 52-G3 details" transform="translate(17.2299 935)" data-marker-x="369.0" data-marker-y="922.0" data-station="Island Falls">
+    <title>IS 52-G3 - click for details</title>
+    <rect x="374.0" y="923.0" width="32" height="32" fill="#101b26" />
+    <rect x="374.0" y="923.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="368" y="917" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(390.0 939.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-B2" />
+      <path d="M22 0 H31" data-bus-node="IS-G3-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G3-TERMINAL" />
+    </g>
+    <text x="395.0" y="986.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G3</text>
+  </g>
+  <g data-device="IS-G3" tabindex="0" role="button" aria-label="IS G3 details" transform="translate(17.2299 968)" data-marker-x="369.0" data-marker-y="963.0" data-station="Island Falls">
+    <title>IS G3 - click for details</title>
+    <rect x="371.0" y="961.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="368" y="958" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(390.0 980.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IS-G3-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IS-G3-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G3-TERMINAL" />
+    </g>
+    <text x="390.0" y="1022.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G3</text>
+  </g>
+  <g data-device="IS-G4-52" tabindex="0" role="button" aria-label="IS 52-G4 details" transform="translate(9.8731 935)" data-marker-x="489.0" data-marker-y="922.0" data-station="Island Falls">
+    <title>IS 52-G4 - click for details</title>
+    <rect x="494.0" y="923.0" width="32" height="32" fill="#101b26" />
+    <rect x="494.0" y="923.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="488" y="917" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(510.0 939.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IS-B2" />
+      <path d="M22 0 H31" data-bus-node="IS-G4-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G4-TERMINAL" />
+    </g>
+    <text x="515.0" y="986.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G4</text>
+  </g>
+  <g data-device="IS-G4" tabindex="0" role="button" aria-label="IS G4 details" transform="translate(9.8731 968)" data-marker-x="489.0" data-marker-y="963.0" data-station="Island Falls">
+    <title>IS G4 - click for details</title>
+    <rect x="491.0" y="961.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="488" y="958" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(510.0 980.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IS-G4-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IS-G4-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IS-G4-TERMINAL" />
+    </g>
+    <text x="510.0" y="1022.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G4</text>
+  </g>
+  <text x="93" y="2035" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="start">STATION SERVICE</text>
+  <g data-device="IS-TSS1" tabindex="0" role="button" aria-label="IS-TSS1 details" transform="translate(2 940)" data-marker-x="159.0" data-marker-y="1153.0" data-station="Island Falls">
+    <title>IS-TSS1 - click for details</title>
+    <rect x="150" y="1140" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="1148" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(180.0 1170.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="208.0" y="1165.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS-TSS1</text>
+    <text x="208.0" y="1190.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <g data-device="IS-TSS2" tabindex="0" role="button" aria-label="IS-TSS2 details" transform="translate(14 940)" data-marker-x="429.0" data-marker-y="1153.0" data-station="Island Falls">
+    <title>IS-TSS2 - click for details</title>
+    <rect x="420" y="1140" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="1148" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(450.0 1170.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="478.0" y="1165.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IS-TSS2</text>
+    <text x="478.0" y="1190.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <text x="93" y="2190" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="11" text-anchor="start">Click equipment for details.</text>
+  <text x="93" y="2210" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="11" text-anchor="start">Service supply routing unresolved.</text>
+  <text x="869.738" y="1020" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="start" data-inspect-node="CTS-T8LV" role="button" tabindex="0" cursor="pointer">T8LV · 12 kV</text>
+  <text x="2833.426" y="1020" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="16" text-anchor="start" data-inspect-node="CTS-T9LV" role="button" tabindex="0" cursor="pointer">T9LV · 12 kV</text>
+  <g data-device="CTS-TIE" tabindex="0" role="button" aria-label="52-T8.9LV details" transform="translate(584 530)" data-marker-x="1224.0" data-marker-y="513.0" data-station="CTS">
+    <title>52-T8.9LV - click for details</title>
+    <rect x="1229.0" y="514.0" width="32" height="32" fill="#101b26" />
+    <rect x="1229.0" y="514.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1223" y="508" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1245.0 530.0) rotate(0) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="CTS-T8LV" />
+      <path d="M22 0 H31" data-bus-node="CTS-T9LV" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-48.05 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T8LV" />
+      <path d="M31 0 H48.05" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T9LV" />
+    </g>
+    <text x="1245.0" y="506.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T8.9LV</text>
+  </g>
+  <g data-device="IRL1" tabindex="0" role="button" aria-label="CTS 52-IRL1 details" transform="translate(149.551 605)" data-marker-x="789.0" data-marker-y="588.0" data-station="CTS">
+    <title>CTS 52-IRL1 - click for details</title>
+    <rect x="794.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="794.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="788" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(810.0 605.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="CTS-T8LV" />
+      <path d="M22 0 H31" data-bus-node="IR-L1-CTS" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T8LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-L1-CTS" />
+    </g>
+    <text x="836.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CTS 52-IRL1</text>
+  </g>
+  <text x="2031.012" y="1534" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" data-inspect-node="IR-B1" role="button" tabindex="0" cursor="pointer">L1 / Bus 1</text>
+  <g data-device="TWL2" tabindex="0" role="button" aria-label="CTS 52-TWL2 details" transform="translate(372.505 605)" data-marker-x="1069.0" data-marker-y="588.0" data-station="CTS">
+    <title>CTS 52-TWL2 - click for details</title>
+    <rect x="1074.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="1074.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1068" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1090.0 605.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="CTS-T8LV" />
+      <path d="M22 0 H31" data-bus-node="TF-L2-CTS" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T8LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-L2-CTS" />
+    </g>
+    <text x="1116.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CTS 52-TWL2</text>
+  </g>
+  <g data-device="TWL1" tabindex="0" role="button" aria-label="CTS 52-TWL1 details" transform="translate(841.616 605)" data-marker-x="1369.0" data-marker-y="588.0" data-station="CTS">
+    <title>CTS 52-TWL1 - click for details</title>
+    <rect x="1374.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="1374.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1368" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1390.0 605.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="CTS-T9LV" />
+      <path d="M22 0 H31" data-bus-node="TF-L1-CTS" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T9LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-L1-CTS" />
+    </g>
+    <text x="1416.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CTS 52-TWL1</text>
+  </g>
+  <g data-device="IRL2" tabindex="0" role="button" aria-label="CTS 52-IRL2 details" transform="translate(1210.293 605)" data-marker-x="1669.0" data-marker-y="588.0" data-station="CTS">
+    <title>CTS 52-IRL2 - click for details</title>
+    <rect x="1674.0" y="589.0" width="32" height="32" fill="#101b26" />
+    <rect x="1674.0" y="589.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1668" y="583" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1690.0 605.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="CTS-T9LV" />
+      <path d="M22 0 H31" data-bus-node="IR-L2-CTS" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-T9LV" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-L2-CTS" />
+    </g>
+    <text x="1716.0" y="609.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">CTS 52-IRL2</text>
+  </g>
+  <text x="2677.401" y="1534" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="15" text-anchor="start" data-inspect-node="IR-B2" role="button" tabindex="0" cursor="pointer">L2 / Bus 2</text>
+  <text x="851.776" y="1470" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" font-weight="600">Twin Falls</text>
+  <g data-jump="Twin Falls" role="button" tabindex="0" aria-label="Open Twin Falls station view"><rect x="1667" y="1432" width="36" height="36" rx="4"/><text x="1685" y="1459" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#e4edf5">↗</text></g>
+  <text x="2053.302" y="1470" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" font-weight="600">Iroquois Falls</text>
+  <g data-jump="Iroquois Falls" role="button" tabindex="0" aria-label="Open Iroquois Falls station view"><rect x="3263.5" y="1432" width="36" height="36" rx="4"/><text x="3281.5" y="1459" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#e4edf5">↗</text></g>
+  <g data-device="TW-G4-52" tabindex="0" role="button" aria-label="TW 52-G4 details" transform="translate(128.4786 815)" data-marker-x="749.0" data-marker-y="802.0" data-station="Twin Falls">
+    <title>TW 52-G4 - click for details</title>
+    <rect x="754.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="754.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="748" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(770.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B2" />
+      <path d="M22 0 H31" data-bus-node="TF-G4-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G4-TERMINAL" />
+    </g>
+    <text x="775.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G4</text>
+  </g>
+  <g data-device="TW-G4" tabindex="0" role="button" aria-label="TW G4 details" transform="translate(128.4786 848)" data-marker-x="749.0" data-marker-y="843.0" data-station="Twin Falls">
+    <title>TW G4 - click for details</title>
+    <rect x="751.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="748" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(770.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="TF-G4-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="TF-G4-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G4-TERMINAL" />
+    </g>
+    <text x="770.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G4</text>
+  </g>
+  <g data-device="TW-G5-52" tabindex="0" role="button" aria-label="TW 52-G5 details" transform="translate(202.4744 815)" data-marker-x="869.0" data-marker-y="802.0" data-station="Twin Falls">
+    <title>TW 52-G5 - click for details</title>
+    <rect x="874.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="874.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="868" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(890.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B2" />
+      <path d="M22 0 H31" data-bus-node="TF-G5-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G5-TERMINAL" />
+    </g>
+    <text x="895.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G5</text>
+  </g>
+  <g data-device="TW-G5" tabindex="0" role="button" aria-label="TW G5 details" transform="translate(202.4744 848)" data-marker-x="869.0" data-marker-y="843.0" data-station="Twin Falls">
+    <title>TW G5 - click for details</title>
+    <rect x="871.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="868" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(890.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="TF-G5-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="TF-G5-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G5-TERMINAL" />
+    </g>
+    <text x="890.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G5</text>
+  </g>
+  <g data-device="TW-G1-52" tabindex="0" role="button" aria-label="TW 52-G1 details" transform="translate(321.9766 815)" data-marker-x="989.0" data-marker-y="802.0" data-station="Twin Falls">
+    <title>TW 52-G1 - click for details</title>
+    <rect x="994.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="994.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="988" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1010.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B1" />
+      <path d="M22 0 H31" data-bus-node="TF-G1-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G1-TERMINAL" />
+    </g>
+    <text x="1015.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G1</text>
+  </g>
+  <g data-device="TW-G1" tabindex="0" role="button" aria-label="TW G1 details" transform="translate(321.9766 848)" data-marker-x="989.0" data-marker-y="843.0" data-station="Twin Falls">
+    <title>TW G1 - click for details</title>
+    <rect x="991.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="988" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1010.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="TF-G1-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="TF-G1-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G1-TERMINAL" />
+    </g>
+    <text x="1010.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G1</text>
+  </g>
+  <g data-device="TW-G2-52" tabindex="0" role="button" aria-label="TW 52-G2 details" transform="translate(365.1408 815)" data-marker-x="1059.0" data-marker-y="802.0" data-station="Twin Falls">
+    <title>TW 52-G2 - click for details</title>
+    <rect x="1064.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1064.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1058" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1080.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B1" />
+      <path d="M22 0 H31" data-bus-node="TF-G2-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G2-TERMINAL" />
+    </g>
+    <text x="1085.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G2</text>
+  </g>
+  <g data-device="TW-G2" tabindex="0" role="button" aria-label="TW G2 details" transform="translate(365.1408 848)" data-marker-x="1059.0" data-marker-y="843.0" data-station="Twin Falls">
+    <title>TW G2 - click for details</title>
+    <rect x="1061.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1058" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1080.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="TF-G2-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="TF-G2-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G2-TERMINAL" />
+    </g>
+    <text x="1080.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G2</text>
+  </g>
+  <g data-device="TW-G3-52" tabindex="0" role="button" aria-label="TW 52-G3 details" transform="translate(414.4717 815)" data-marker-x="1139.0" data-marker-y="802.0" data-station="Twin Falls">
+    <title>TW 52-G3 - click for details</title>
+    <rect x="1144.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1144.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1138" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1160.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B1" />
+      <path d="M22 0 H31" data-bus-node="TF-G3-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G3-TERMINAL" />
+    </g>
+    <text x="1165.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G3</text>
+  </g>
+  <g data-device="TW-G3" tabindex="0" role="button" aria-label="TW G3 details" transform="translate(414.4717 848)" data-marker-x="1139.0" data-marker-y="843.0" data-station="Twin Falls">
+    <title>TW G3 - click for details</title>
+    <rect x="1141.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1138" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1160.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="TF-G3-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="TF-G3-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-G3-TERMINAL" />
+    </g>
+    <text x="1160.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G3</text>
+  </g>
+  <g data-device="IR-G1-52" tabindex="0" role="button" aria-label="IR 52-G1 details" transform="translate(759.8920 815)" data-marker-x="1284.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G1 - click for details</title>
+    <rect x="1289.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1289.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1283" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1305.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-G1-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G1-TERMINAL" />
+    </g>
+    <text x="1310.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G1</text>
+  </g>
+  <g data-device="IR-G1" tabindex="0" role="button" aria-label="IR G1 details" transform="translate(759.8920 848)" data-marker-x="1284.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G1 - click for details</title>
+    <rect x="1286.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1283" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1305.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G1-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G1-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G1-TERMINAL" />
+    </g>
+    <text x="1305.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G1</text>
+  </g>
+  <g data-device="IR-G2-52" tabindex="0" role="button" aria-label="IR 52-G2 details" transform="translate(810.1934 815)" data-marker-x="1334.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G2 - click for details</title>
+    <rect x="1339.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1339.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1333" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1355.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-G2-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G2-TERMINAL" />
+    </g>
+    <text x="1360.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G2</text>
+  </g>
+  <g data-device="IR-G2" tabindex="0" role="button" aria-label="IR G2 details" transform="translate(810.1934 848)" data-marker-x="1334.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G2 - click for details</title>
+    <rect x="1336.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1333" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1355.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G2-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G2-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G2-TERMINAL" />
+    </g>
+    <text x="1355.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G2</text>
+  </g>
+  <g data-device="IR-G3-52" tabindex="0" role="button" aria-label="IR 52-G3 details" transform="translate(860.4958 815)" data-marker-x="1384.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G3 - click for details</title>
+    <rect x="1389.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1389.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1383" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1405.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-G3-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G3-TERMINAL" />
+    </g>
+    <text x="1410.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G3</text>
+  </g>
+  <g data-device="IR-G3" tabindex="0" role="button" aria-label="IR G3 details" transform="translate(860.4958 848)" data-marker-x="1384.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G3 - click for details</title>
+    <rect x="1386.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1383" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1405.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G3-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G3-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G3-TERMINAL" />
+    </g>
+    <text x="1405.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G3</text>
+  </g>
+  <g data-device="IR-G4-52" tabindex="0" role="button" aria-label="IR 52-G4 details" transform="translate(910.7972 815)" data-marker-x="1434.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G4 - click for details</title>
+    <rect x="1439.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1439.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1433" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1455.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-G4-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G4-TERMINAL" />
+    </g>
+    <text x="1460.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G4</text>
+  </g>
+  <g data-device="IR-G4" tabindex="0" role="button" aria-label="IR G4 details" transform="translate(910.7972 848)" data-marker-x="1434.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G4 - click for details</title>
+    <rect x="1436.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1433" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1455.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G4-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G4-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G4-TERMINAL" />
+    </g>
+    <text x="1455.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G4</text>
+  </g>
+  <g data-device="IR-G5-52" tabindex="0" role="button" aria-label="IR 52-G5 details" transform="translate(971.1586 815)" data-marker-x="1494.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G5 - click for details</title>
+    <rect x="1499.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1499.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1493" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1515.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-G5-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G5-TERMINAL" />
+    </g>
+    <text x="1520.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G5</text>
+  </g>
+  <g data-device="IR-G5" tabindex="0" role="button" aria-label="IR G5 details" transform="translate(971.1586 848)" data-marker-x="1494.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G5 - click for details</title>
+    <rect x="1496.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1493" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1515.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G5-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G5-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G5-TERMINAL" />
+    </g>
+    <text x="1515.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G5</text>
+  </g>
+  <g data-device="IR-G6-52" tabindex="0" role="button" aria-label="IR 52-G6 details" transform="translate(1119.7503 815)" data-marker-x="1579.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G6 - click for details</title>
+    <rect x="1584.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1584.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1578" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1600.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B2" />
+      <path d="M22 0 H31" data-bus-node="IR-G6-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G6-TERMINAL" />
+    </g>
+    <text x="1605.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G6</text>
+  </g>
+  <g data-device="IR-G6" tabindex="0" role="button" aria-label="IR G6 details" transform="translate(1119.7503 848)" data-marker-x="1579.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G6 - click for details</title>
+    <rect x="1581.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1578" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1600.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G6-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G6-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G6-TERMINAL" />
+    </g>
+    <text x="1600.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G6</text>
+  </g>
+  <g data-device="IR-G7-52" tabindex="0" role="button" aria-label="IR 52-G7 details" transform="translate(1180.1128 815)" data-marker-x="1639.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G7 - click for details</title>
+    <rect x="1644.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1644.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1638" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1660.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B2" />
+      <path d="M22 0 H31" data-bus-node="IR-G7-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G7-TERMINAL" />
+    </g>
+    <text x="1665.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G7</text>
+  </g>
+  <g data-device="IR-G7" tabindex="0" role="button" aria-label="IR G7 details" transform="translate(1180.1128 848)" data-marker-x="1639.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G7 - click for details</title>
+    <rect x="1641.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1638" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1660.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G7-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G7-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G7-TERMINAL" />
+    </g>
+    <text x="1660.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G7</text>
+  </g>
+  <g data-device="IR-G8-52" tabindex="0" role="button" aria-label="IR 52-G8 details" transform="translate(1240.4742 815)" data-marker-x="1699.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G8 - click for details</title>
+    <rect x="1704.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1704.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1698" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1720.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B2" />
+      <path d="M22 0 H31" data-bus-node="IR-G8-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G8-TERMINAL" />
+    </g>
+    <text x="1725.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G8</text>
+  </g>
+  <g data-device="IR-G8" tabindex="0" role="button" aria-label="IR G8 details" transform="translate(1240.4742 848)" data-marker-x="1699.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G8 - click for details</title>
+    <rect x="1701.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1698" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1720.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G8-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G8-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G8-TERMINAL" />
+    </g>
+    <text x="1720.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G8</text>
+  </g>
+  <g data-device="IR-G9-52" tabindex="0" role="button" aria-label="IR 52-G9 details" transform="translate(1300.8367 815)" data-marker-x="1759.0" data-marker-y="802.0" data-station="Iroquois Falls">
+    <title>IR 52-G9 - click for details</title>
+    <rect x="1764.0" y="803.0" width="32" height="32" fill="#101b26" />
+    <rect x="1764.0" y="803.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1758" y="797" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1780.0 819.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B2" />
+      <path d="M22 0 H31" data-bus-node="IR-G9-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G9-TERMINAL" />
+    </g>
+    <text x="1785.0" y="866.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G9</text>
+  </g>
+  <g data-device="IR-G9" tabindex="0" role="button" aria-label="IR G9 details" transform="translate(1300.8367 848)" data-marker-x="1759.0" data-marker-y="843.0" data-station="Iroquois Falls">
+    <title>IR G9 - click for details</title>
+    <rect x="1761.0" y="841.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1758" y="838" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1780.0 860.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G9-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G9-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G9-TERMINAL" />
+    </g>
+    <text x="1780.0" y="902.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G9</text>
+  </g>
+  <rect x="1705.7851239669421" y="945" width="395.4545454545455" height="155" rx="4" fill="none" stroke="#526576" stroke-dasharray="5 5" transform="scale(1.55 2)" />
+  <text x="2677.401" y="1936" fill="#dfb66a" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="start" data-600v-route-label="true" data-inspect-node="IR-B600" role="button" tabindex="0" cursor="pointer">600 V bus - user-confirmed route</text>
+  <g data-device="IR-G11-52" tabindex="0" role="button" aria-label="IR 52-G11 details" transform="translate(1144.3293 1000)" data-marker-x="1599.0" data-marker-y="987.0" data-station="Iroquois Falls">
+    <title>IR 52-G11 - click for details</title>
+    <rect x="1604.0" y="988.0" width="32" height="32" fill="#101b26" />
+    <rect x="1604.0" y="988.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1598" y="982" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1620.0 1004.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B600" />
+      <path d="M22 0 H31" data-bus-node="IR-G11-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B600" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G11-TERMINAL" />
+    </g>
+    <text x="1625.0" y="1051.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G11</text>
+  </g>
+  <g data-device="IR-G11" tabindex="0" role="button" aria-label="IR G11 details" transform="translate(1144.3293 1033)" data-marker-x="1599.0" data-marker-y="1028.0" data-station="Iroquois Falls">
+    <title>IR G11 - click for details</title>
+    <rect x="1601.0" y="1026.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1598" y="1023" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1620.0 1045.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G11-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G11-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G11-TERMINAL" />
+    </g>
+    <text x="1620.0" y="1087.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G11</text>
+  </g>
+  <g data-device="IR-G12-52" tabindex="0" role="button" aria-label="IR 52-G12 details" transform="translate(1234.8720 1000)" data-marker-x="1689.0" data-marker-y="987.0" data-station="Iroquois Falls">
+    <title>IR 52-G12 - click for details</title>
+    <rect x="1694.0" y="988.0" width="32" height="32" fill="#101b26" />
+    <rect x="1694.0" y="988.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1688" y="982" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1710.0 1004.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B600" />
+      <path d="M22 0 H31" data-bus-node="IR-G12-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B600" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G12-TERMINAL" />
+    </g>
+    <text x="1715.0" y="1051.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G12</text>
+  </g>
+  <g data-device="IR-G12" tabindex="0" role="button" aria-label="IR G12 details" transform="translate(1234.8720 1033)" data-marker-x="1689.0" data-marker-y="1028.0" data-station="Iroquois Falls">
+    <title>IR G12 - click for details</title>
+    <rect x="1691.0" y="1026.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1688" y="1023" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1710.0 1045.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G12-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G12-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G12-TERMINAL" />
+    </g>
+    <text x="1710.0" y="1087.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G12</text>
+  </g>
+  <g data-device="IR-G13-52" tabindex="0" role="button" aria-label="IR 52-G13 details" transform="translate(1325.4147 1000)" data-marker-x="1779.0" data-marker-y="987.0" data-station="Iroquois Falls">
+    <title>IR 52-G13 - click for details</title>
+    <rect x="1784.0" y="988.0" width="32" height="32" fill="#101b26" />
+    <rect x="1784.0" y="988.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1778" y="982" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1800.0 1004.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B600" />
+      <path d="M22 0 H31" data-bus-node="IR-G13-TERMINAL" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B600" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G13-TERMINAL" />
+    </g>
+    <text x="1805.0" y="1051.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-G13</text>
+  </g>
+  <g data-device="IR-G13" tabindex="0" role="button" aria-label="IR G13 details" transform="translate(1325.4147 1033)" data-marker-x="1779.0" data-marker-y="1028.0" data-station="Iroquois Falls">
+    <title>IR G13 - click for details</title>
+    <rect x="1781.0" y="1026.0" width="38" height="38" fill="#101b26" />
+    <rect class="ot-hit" x="1778" y="1023" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="generator" transform="translate(1800.0 1045.0) rotate(0) scale(0.68)">
+      <circle class="node-shape " cx="0" cy="0" r="25" stroke="#75c5d4" stroke-width="4" fill="none" data-bus-node="IR-G13-TERMINAL" />
+      <path class="node-shape" d="M-14 0q7-13 14 0t14 0" fill="none" stroke="#75c5d4" stroke-width="4" data-bus-node="IR-G13-TERMINAL" />
+      <path d="M0 -50 V-25" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-G13-TERMINAL" />
+    </g>
+    <text x="1800.0" y="1087.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">G13</text>
+  </g>
+  <g data-device="TW-TIE" tabindex="0" role="button" aria-label="TW 52-BT details" transform="translate(274.963 790)" data-marker-x="946.5" data-marker-y="773.0" data-station="Twin Falls">
+    <title>TW 52-BT - click for details</title>
+    <rect x="951.5" y="774.0" width="32" height="32" fill="#101b26" />
+    <rect x="951.5" y="774.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="945.5" y="768" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(967.5 790.0) rotate(0) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-B2" />
+      <path d="M22 0 H31" data-bus-node="TF-B1" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="open" d="M-13 0 H13" />
+      <path d="M-48.05 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B2" />
+      <path d="M31 0 H48.05" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B1" />
+    </g>
+    <text x="967.5" y="766.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW 52-BT</text>
+  </g>
+  <g data-device="IR-TIE" tabindex="0" role="button" aria-label="IR 52-BT details" transform="translate(1044.388 790)" data-marker-x="1534.0" data-marker-y="773.0" data-station="Iroquois Falls">
+    <title>IR 52-BT - click for details</title>
+    <rect x="1539.0" y="774.0" width="32" height="32" fill="#101b26" />
+    <rect x="1539.0" y="774.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1533" y="768" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1555.0 790.0) rotate(0) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B1" />
+      <path d="M22 0 H31" data-bus-node="IR-B2" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="open" d="M-13 0 H13" />
+      <path d="M-48.05 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B1" />
+      <path d="M31 0 H48.05" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+    </g>
+    <text x="1555.0" y="766.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR 52-BT</text>
+  </g>
+  <text x="806.869" y="2014" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="start">Line jumps: crossing, no connection.</text>
+  <text x="806.869" y="2058" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="start">Light outlines: physical station areas.</text>
+  <path d="M 30.76923076923077 1230.0 H 2130.0" stroke="#75c5d4" stroke-width="0.6" fill="none" transform="scale(1.55 2)" />
+  <text x="47.692" y="2512" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="13" text-anchor="start">Source: FLC-2.1-C-07 Rev 02 · §§5.2–5.7. Conceptual grouping; confirm topology against 085-4-2101r13.</text>
+  <text x="47.692" y="2554" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="start">Island topology / MW and unit-breaker states supplied by user. Unknown auxiliary wiring remains explicit; click devices for details.</text>
+  <text x="3301.5" y="2512" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">Bus / terminal state: green = energized, red = dead, amber = unknown</text>
+  <g data-device="TW-52L2" tabindex="0" role="button" aria-label="TW 52-L2 details" transform="translate(81.869 751)" data-marker-x="704.0" data-marker-y="734.0" data-station="Twin Falls">
+    <title>TW 52-L2 - click for details</title>
+    <rect x="709.0" y="735.0" width="32" height="32" fill="#101b26" />
+    <rect x="709.0" y="735.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="703" y="729" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(725.0 751.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-L2-GS" />
+      <path d="M22 0 H31" data-bus-node="TF-B2" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-L2-GS" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B2" />
+    </g>
+    <text x="751.0" y="769.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW 52-L2</text>
+  </g>
+  <g data-device="TW-52L1" tabindex="0" role="button" aria-label="TW 52-L1 details" transform="translate(452.131 751)" data-marker-x="1169.0" data-marker-y="734.0" data-station="Twin Falls">
+    <title>TW 52-L1 - click for details</title>
+    <rect x="1174.0" y="735.0" width="32" height="32" fill="#101b26" />
+    <rect x="1174.0" y="735.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1168" y="729" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1190.0 751.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="TF-L1-GS" />
+      <path d="M22 0 H31" data-bus-node="TF-B1" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-L1-GS" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="TF-B1" />
+    </g>
+    <text x="1216.0" y="769.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW 52-L1</text>
+  </g>
+  <text x="2031.012" y="1926" fill="#dfb66a" font-family="Helvetica,Arial,sans-serif" font-size="12" text-anchor="start">IR L1/L2: no GS-end isolation point (§5.9.1)</text>
+  <text x="807" y="1810" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="start">STATION SERVICE</text>
+  <g data-device="TW-TSS1" tabindex="0" role="button" aria-label="TW-TSS1 details" transform="translate(130 760)" data-marker-x="779.0" data-marker-y="1113.0" data-station="Twin Falls">
+    <title>TW-TSS1 - click for details</title>
+    <rect x="770" y="1100" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="778" y="1108" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(800.0 1130.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="828.0" y="1125.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW-TSS1</text>
+    <text x="828.0" y="1150.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <path d="M 607.4766355140187 1158.0 V 1196.0" class="ot-wire unknown" stroke="#f2bd62" stroke-width="1.8" fill="none" transform="scale(1.55 2)" />
+  <g data-device="TW-SS1" tabindex="0" role="button" aria-label="52-SS1 details" transform="translate(130 790)" data-marker-x="779.0" data-marker-y="1193.0" data-station="Twin Falls">
+    <title>52-SS1 - click for details</title>
+    <rect x="784.0" y="1194.0" width="32" height="32" fill="#101b26" />
+    <rect x="784.0" y="1194.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="778" y="1188" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(800.0 1210.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="826.0" y="1214.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-SS1</text>
+  </g>
+  <g data-device="TW-TSS2" tabindex="0" role="button" aria-label="TW-TSS2 details" transform="translate(290 760)" data-marker-x="1059.0" data-marker-y="1113.0" data-station="Twin Falls">
+    <title>TW-TSS2 - click for details</title>
+    <rect x="1050" y="1100" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1058" y="1108" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1080.0 1130.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="1108.0" y="1125.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW-TSS2</text>
+    <text x="1108.0" y="1150.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <path d="M 931.9626168224299 1158.0 V 1196.0" class="ot-wire unknown" stroke="#f2bd62" stroke-width="1.8" fill="none" transform="scale(1.55 2)" />
+  <g data-device="TW-SS2" tabindex="0" role="button" aria-label="52-SS2 details" transform="translate(290 790)" data-marker-x="1059.0" data-marker-y="1193.0" data-station="Twin Falls">
+    <title>52-SS2 - click for details</title>
+    <rect x="1064.0" y="1194.0" width="32" height="32" fill="#101b26" />
+    <rect x="1064.0" y="1194.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1058" y="1188" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1080.0 1210.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="1106.0" y="1214.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-SS2</text>
+  </g>
+  <g data-device="TW-SS-TIE" tabindex="0" role="button" aria-label="52BT-SS details" transform="translate(205 745)" data-marker-x="924.0" data-marker-y="1293.0" data-station="Twin Falls">
+    <title>52BT-SS - click for details</title>
+    <rect x="929.0" y="1294.0" width="32" height="32" fill="#101b26" />
+    <rect x="929.0" y="1294.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="923" y="1288" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(945.0 1310.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="open" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="945.0" y="1274.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">TW 52BT-SS</text>
+  </g>
+  <text x="807" y="2120" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="11" text-anchor="start">Service bus routing unresolved; click for details.</text>
+  <text x="2000" y="2208" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="start">SLUICE-GATE SUPPLY</text>
+  <g data-device="IR-T12" tabindex="0" role="button" aria-label="IR-T12 details" transform="translate(660 1065)" data-marker-x="1359.0" data-marker-y="1193.0" data-station="Iroquois Falls">
+    <title>IR-T12 - click for details</title>
+    <rect x="1350" y="1180" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1358" y="1188" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1380.0 1210.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="1408.0" y="1205.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR-T12</text>
+    <text x="1408.0" y="1230.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <g data-device="IR-T14" tabindex="0" role="button" aria-label="IR-T14 details" transform="translate(580 1065)" data-marker-x="1709.0" data-marker-y="1193.0" data-station="Iroquois Falls">
+    <title>IR-T14 - click for details</title>
+    <rect x="1700" y="1180" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1708" y="1188" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1730.0 1210.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="1758.0" y="1205.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR-T14</text>
+    <text x="1758.0" y="1230.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <g data-device="IR-SLUICE" tabindex="0" role="button" aria-label="52-T12.14 details" transform="translate(625 1215)" data-marker-x="1529.0" data-marker-y="1138.0" data-station="Iroquois Falls">
+    <title>52-T12.14 - click for details</title>
+    <rect x="1534.0" y="1139.0" width="32" height="32" fill="#101b26" />
+    <rect x="1534.0" y="1139.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1528" y="1133" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1550.0 1155.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path data-position-bar="closed" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="1576.0" y="1159.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-T12.14</text>
+  </g>
+  <text x="2620" y="2208" fill="#9db0c0" font-family="Helvetica,Arial,sans-serif" font-size="14" text-anchor="start">STATION SERVICE</text>
+  <g data-device="IR-TSS1" tabindex="0" role="button" aria-label="IR-TSS1 details" transform="translate(1290 945)" data-marker-x="1359.0" data-marker-y="1313.0" data-station="Iroquois Falls">
+    <title>IR-TSS1 - click for details</title>
+    <rect x="1350" y="1300" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1358" y="1308" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1380.0 1330.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="1408.0" y="1325.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR-TSS1</text>
+    <text x="1408.0" y="1350.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <path d="M 1425.3719008264463 1358.0 V 1386.0" class="ot-wire unknown" stroke="#f2bd62" stroke-width="1.8" fill="none" transform="scale(1.55 2)" />
+  <g data-device="IR-SS1" tabindex="0" role="button" aria-label="52-SS1 details" transform="translate(1290 970)" data-marker-x="1359.0" data-marker-y="1383.0" data-station="Iroquois Falls">
+    <title>52-SS1 - click for details</title>
+    <rect x="1364.0" y="1384.0" width="32" height="32" fill="#101b26" />
+    <rect x="1364.0" y="1384.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1358" y="1378" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1380.0 1400.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="1406.0" y="1404.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-SS1</text>
+  </g>
+  <g data-device="IR-TSS2" tabindex="0" role="button" aria-label="IR-TSS2 details" transform="translate(1290 945)" data-marker-x="1709.0" data-marker-y="1313.0" data-station="Iroquois Falls">
+    <title>IR-TSS2 - click for details</title>
+    <rect x="1700" y="1300" width="70" height="60" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1708" y="1308" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(1730.0 1330.0)" fill="none" stroke="#75c5d4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" />
+      <path d="M0 -56 V-10" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" />
+      <path d="M0 56 V10" />
+    </g>
+    <text x="1758.0" y="1325.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR-TSS2</text>
+    <text x="1758.0" y="1350.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#a9bdcc" data-device-label="secondary" font-weight="400">12.5 / 0.6 kV</text>
+  </g>
+  <path d="M 1928.6776859504132 1358.0 V 1386.0" class="ot-wire unknown" stroke="#f2bd62" stroke-width="1.8" fill="none" transform="scale(1.55 2)" />
+  <g data-device="IR-SS2" tabindex="0" role="button" aria-label="52-SS2 details" transform="translate(1290 970)" data-marker-x="1709.0" data-marker-y="1383.0" data-station="Iroquois Falls">
+    <title>52-SS2 - click for details</title>
+    <rect x="1714.0" y="1384.0" width="32" height="32" fill="#101b26" />
+    <rect x="1714.0" y="1384.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1708" y="1378" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" data-breaker-state="unknown" transform="translate(1730.0 1400.0) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 M22 0 H31" />
+      <rect x="-22" y="-22" width="44" height="44" rx="0" />
+      <path d="M-62 0 H-31 M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="1756.0" y="1404.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">52-SS2</text>
+  </g>
+  <g data-device="CTS-BS6F" tabindex="0" role="button" aria-label="BS6-F details" transform="scale(1.55 2) translate(172.39669421487588 0)" data-marker-x="1656.0" data-marker-y="267.0" data-station="CTS">
+    <title>BS6-F - click for details</title>
+    <text x="1670" y="270" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(1670 270) scale(0.6451612903225806 0.5) translate(-1670 -270)">BS6-F</text>
+  </g>
+  <g data-device="CTS-BS6G" tabindex="0" role="button" aria-label="BS6-G details" transform="scale(1.55 2) translate(229.33884297520672 0)" data-marker-x="1786.0" data-marker-y="267.0" data-station="CTS">
+    <title>BS6-G - click for details</title>
+    <text x="1800" y="270" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(1800 270) scale(0.6451612903225806 0.5) translate(-1800 -270)">BS6-G</text>
+  </g>
+  <g data-device="CTS-ACOIL" tabindex="0" role="button" aria-label="A1L93 A coil details" transform="scale(1.55 2) translate(172.39669421487588 0)" data-marker-x="1656.0" data-marker-y="367.0" data-station="CTS">
+    <title>A1L93 A coil - click for details</title>
+    <text x="1670" y="370" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(1670 370) scale(0.6451612903225806 0.5) translate(-1670 -370)">A1L93 A coil</text>
+  </g>
+  <g data-device="CTS-BCOIL" tabindex="0" role="button" aria-label="A1L93 B coil details" transform="scale(1.55 2) translate(229.33884297520672 0)" data-marker-x="1786.0" data-marker-y="367.0" data-station="CTS">
+    <title>A1L93 B coil - click for details</title>
+    <text x="1800" y="370" fill="#e4edf5" font-family="Helvetica,Arial,sans-serif" font-size="22" text-anchor="start" data-device-label="primary" transform="translate(1800 370) scale(0.6451612903225806 0.5) translate(-1800 -370)">A1L93 B coil</text>
+  </g>
+  <g data-device="T4-DS" tabindex="0" role="button" aria-label="89-T4-HV details" transform="translate(1.944 207.0)" data-marker-x="159.0" data-marker-y="266.0" data-station="CTS">
+    <title>89-T4-HV - click for details</title>
+    <rect x="164.0" y="267.0" width="32" height="32" fill="#101b26" />
+    <rect x="164.0" y="267.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="158" y="261" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="disconnect" transform="translate(180.0 283.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-A1" />
+      <path class="node-shape" d="M20 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T4-ISO" />
+      <circle class="node-shape " cx="-20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-20 0L12 -22" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T4-ISO" />
+    </g>
+    <text x="206.0" y="287.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-T4-HV</text>
+  </g>
+  <g data-device="T7-DS" tabindex="0" role="button" aria-label="89-T7-HV details" transform="translate(13.551 207.0)" data-marker-x="429.0" data-marker-y="266.0" data-station="CTS">
+    <title>89-T7-HV - click for details</title>
+    <rect x="434.0" y="267.0" width="32" height="32" fill="#101b26" />
+    <rect x="434.0" y="267.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="428" y="261" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="disconnect" transform="translate(450.0 283.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-A1" />
+      <path class="node-shape" d="M20 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T7-ISO" />
+      <circle class="node-shape " cx="-20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-20 0L12 -22" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T7-ISO" />
+    </g>
+    <text x="476.0" y="287.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-T7-HV</text>
+  </g>
+  <g data-device="T8-DS" tabindex="0" role="button" aria-label="89-T8-HV details" transform="translate(284.916 207.0)" data-marker-x="959.0" data-marker-y="266.0" data-station="CTS">
+    <title>89-T8-HV - click for details</title>
+    <rect x="964.0" y="267.0" width="32" height="32" fill="#101b26" />
+    <rect x="964.0" y="267.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="958" y="261" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="disconnect" transform="translate(980.0 283.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-A1" />
+      <path class="node-shape" d="M20 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T8-ISO" />
+      <circle class="node-shape " cx="-20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-20 0L12 -22" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T8-ISO" />
+    </g>
+    <text x="1006.0" y="287.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-T8-HV</text>
+  </g>
+  <g data-device="T9-DS" tabindex="0" role="button" aria-label="89-T9-HV details" transform="translate(989.087 207.0)" data-marker-x="1489.0" data-marker-y="266.0" data-station="CTS">
+    <title>89-T9-HV - click for details</title>
+    <rect x="1494.0" y="267.0" width="32" height="32" fill="#101b26" />
+    <rect x="1494.0" y="267.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="1488" y="261" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="disconnect" transform="translate(1510.0 283.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="CTS-A1" />
+      <path class="node-shape" d="M20 0h18" fill="none" stroke="#75c5d4" stroke-width="6" data-bus-node="T9-ISO" />
+      <circle class="node-shape " cx="-20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-20 0L12 -22" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="CTS-A1" />
+      <path d="M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="T9-ISO" />
+    </g>
+    <text x="1536.0" y="287.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">89-T9-HV</text>
+  </g>
+  <g data-device="A1L93-DS" tabindex="0" role="button" aria-label="A1L93-L details" transform="translate(93.813 137)" data-marker-x="719.0" data-marker-y="120.0" data-station="CTS">
+    <title>A1L93-L - click for details</title>
+    <rect x="724.0" y="121.0" width="32" height="32" fill="#101b26" />
+    <rect x="724.0" y="121.0" width="32" height="32" fill="none" pointer-events="all" />
+    <rect class="ot-hit" x="718" y="115" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="disconnect" transform="translate(740.0 137.0) rotate(90) scale(0.56)">
+      <path class="node-shape" d="M-38 0h18M20 0h18" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <circle class="node-shape " cx="-20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <circle class="node-shape " cx="20" cy="0" r="3" stroke="#75c5d4" stroke-width="6" fill="none" />
+      <path class="node-shape" d="M-20 0L12 -22" fill="none" stroke="#75c5d4" stroke-width="6" />
+      <path d="M-76 0 H-38 M38 0 H76" stroke="#75c5d4" stroke-width="3" fill="none" />
+    </g>
+    <text x="766.0" y="141.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">A1L93-L</text>
+  </g>
+  <g data-device="IR-52L3" tabindex="0" role="button" aria-label="IR 52-L3 details" data-marker-x="2109.0" data-marker-y="828.0" data-station="Iroquois Falls" transform="translate(1171.5 845)">
+    <title>IR 52-L3 - click for details</title>
+    <rect x="2114.0" y="829.0" width="32" height="32" fill="#101b26" />
+    <rect class="ot-hit" x="2108" y="823" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="breaker" transform="translate(2130 845) rotate(90) scale(0.62)" stroke="#9db0c0" stroke-width="5.5" fill="none">
+      <path d="M-31 0 H-22 " data-bus-node="IR-B2" />
+      <path d="M22 0 H31" data-bus-node="IR-L3-TX-HV" />
+      <rect x="-22" y="-22" width="44" height="44" />
+      <path data-position-bar="simulation" d="M-13 0 H13" />
+      <path d="M-62 0 H-31 " stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-B2" />
+      <path d="M31 0 H62" stroke="#75c5d4" stroke-width="3" fill="none" data-bus-node="IR-L3-TX-HV" />
+    </g>
+    <text x="2158.0" y="849.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">IR 52-L3</text>
+  </g>
+  <g data-device="IR-T-600V" tabindex="0" role="button" aria-label="12.5 / 0.6 kV transformer (tag unverified) details" data-marker-x="2109.0" data-marker-y="913.0" data-station="Iroquois Falls" transform="translate(1171.5 930)">
+    <title>12.5 / 0.6 kV transformer (tag unverified) - click for details</title>
+    <rect x="2110" y="910" width="40" height="40" fill="#101b26" />
+    <rect class="ot-hit" x="2108" y="908" width="44" height="44" rx="3" />
+    <g data-northstar-symbol="transformer" transform="translate(2130.0 930.0)" stroke="#9db0c0" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path data-winding="north" d="M-20 -10 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" data-bus-node="IR-L3-TX-HV" />
+      <path d="M0 -56 V-10" data-bus-node="IR-L3-TX-HV" />
+      <path data-winding="south" d="M-20 10 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0 a5 5 0 0 1 10 0" data-bus-node="IR-B600" />
+      <path d="M0 56 V10" data-bus-node="IR-B600" />
+    </g>
+    <text x="2158.0" y="925.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#e4edf5" data-device-label="primary" font-weight="600">12.5 / 0.6 kV</text>
+    <text x="2158.0" y="950.0" text-anchor="start" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f2bc61" data-device-label="secondary" font-weight="400">Tag / rating unverified</text>
+  </g>
+  <g data-device="IR-B600" tabindex="0" role="button" aria-label="IR 600 V bus details" data-station="Iroquois Falls" transform="scale(1.55 2)">
+    <path d="M1770.495867768595 985 H2130" stroke="transparent" stroke-width="15" fill="none" data-bus-node="IR-B600" />
+  </g>
+</svg>

@@ -94,7 +94,10 @@ def solve_complex(model, states, memory, dt=0):
             s=states[d['equipmentId']];rated=d['parameters']['ratedMW'];r=find(d['terminals'][0]['nodeId'])
             electrical=s['mechanicalMW'] if grid else s['mechanicalMW']+(p_load-mechanical)*rated/max(capacity,1)
             qgen=s['requestedMvar']
-            if s['excitationMode']=='avr':qgen+=clip((s['voltageTargetPu']-previous.get('voltagePu',1))*rated/.05,-3,3)
+            if s['excitationMode']=='avr':
+                terminal=d['terminals'][0]['nodeId']
+                terminal_pu=memory.get(terminal,{}).get('voltagePu',1)
+                qgen+=clip((s['voltageTargetPu']-terminal_pu)*rated/.05,-3,3)
             qgen=clip(qgen,-d['parameters']['maxMvar'],d['parameters']['maxMvar'])
             p[r]+=electrical/base;q[r]+=qgen/base
             source_outputs[d['equipmentId']]=dict(activeMW=electrical,reactiveMvar=qgen)

@@ -82,15 +82,15 @@
     const nodeState = snapshot.diagram?.nodeObservations || {};
     const lines = devices.filter(device => device.terminals.length === 2).map(device => {
       const [a,b] = device.terminals, left = nodeState[a.nodeId], right = nodeState[b.nodeId];
-      const energized = left?.energization === 'energized' && right?.energization === 'energized';
-      const knownPosition = device.type === 'line' || device.indicationQuality === 'good';
-      const active = device.type === 'line' || (knownPosition && device.reportedPosition === 'closed');
-      const cls = !left || !right || left.energization === 'indeterminate' || right.energization === 'indeterminate' || (!knownPosition && device.type !== 'line') ? 'unknown' : active && energized ? 'energized' : 'deenergized';
+      // An open device can have voltage on either side, including a backfed load side.
+      const terminalClass = observation => ['energized','deenergized'].includes(observation?.energization)
+        ? observation.energization : 'unknown';
       const [ax,ay] = position(a.nodeId), [bx,by] = position(b.nodeId), midpoint = (ax + bx) / 2, midY = (ay + by) / 2;
       const switcher = ['breaker','isolator','earth_switch'].includes(device.type);
       const reported = device.indicationQuality === 'good' ? device.reportedPosition : 'unknown';
       const symbol = switcher ? `<g class="sim-switch" data-equipment="${esc(device.equipmentId)}" tabindex="0" role="button" aria-label="Select ${esc(device.equipmentId)}, returned indication ${esc(reported)}, quality ${esc(device.indicationQuality)}"><circle cx="${midpoint}" cy="${midY}" r="12"/><text x="${midpoint}" y="${midY+4}">${reported === 'closed' ? '●' : reported === 'open' ? '○' : '?'}</text><text class="sim-device-label" x="${midpoint}" y="${midY+31}">${esc(device.equipmentId)}</text></g>` : `<text class="sim-device-label" x="${midpoint}" y="${midY-10}">${esc(device.equipmentId)}</text>`;
-      return `<g class="sim-edge ${cls}"><line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}"/>${symbol}</g>`;
+      return `<g class="sim-edge ${terminalClass(left)}"><line x1="${ax}" y1="${ay}" x2="${midpoint}" y2="${midY}"/></g>
+        <g class="sim-edge ${terminalClass(right)}"><line x1="${midpoint}" y1="${midY}" x2="${bx}" y2="${by}"/></g>${symbol}`;
     }).join('');
     const points = nodes.filter(node => node.kind !== 'earth').map(node => {
       const state = nodeState[node.nodeId] || {};

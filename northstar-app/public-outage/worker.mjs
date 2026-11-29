@@ -124,5 +124,5 @@ export async function publicOutage(request,assets,upstreamFetch=fetch,referenceL
     return page(assets[file].replace('<body','<body data-outage-visitor="'+actor+'"'));
   }
   return new Response(request.method==='HEAD'?null:assets[file],{headers:{...security,
-    'content-type':file.endsWith('.js')?'application/javascript; charset=utf-8':'text/css; charset=utf-8'}});
+    'content-type':file.endsWith('.js')?'application/javascript; charset=utf-8':file.endsWith('.svg')?'image/svg+xml':'text/css; charset=utf-8'}});
 }

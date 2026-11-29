@@ -15,7 +15,7 @@
     check:'M12 2l8 3v6c0 5-4 8-8 11-4-3-8-6-8-11V5z M8 11l3 3 5-6',distribution:'M3 10l18-7-6 18-4-7z M11 14L21 3',
     log:'M3 7h5m8 0h5 M8 7l8-5 M3 18h5m8 0h5 M8 18h8',closeout:'M5 21V3 M5 4q4-2 8 0t7 0v10q-4 2-7 0t-8 0',
     fullscreen:'M9 4H4v5 M15 4h5v5 M20 15v5h-5 M9 20H4v-5',restore:'M4 9h5V4 M15 4v5h5 M20 15h-5v5 M9 20v-5H4',
-    reports:'M4 3h11l5 5v13H4z M14 3v6h6 M8 17v-3 M12 17v-6 M16 17v-4'};
+    trainer:'M2 12h5l3-7 4 14 3-7h5',reports:'M4 3h11l5 5v13H4z M14 3v6h6 M8 17v-3 M12 17v-6 M16 17v-4'};
   const icon = name => `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"></path></svg>`;
   const base = visitor ? mount+'/' : '/outage-manager.html';
   const sourceUrl = api + '/library/book';
@@ -27,7 +27,7 @@
     if(id) query.set('id',id);
     return mount+'/outage-manager-package.html?'+query;
   }
-  const menuViews = [['home','Home'],['outages','Outages'],['library','UWPC'],['reports','Reports'],['inbox','Inbox']];
+  const menuViews = [['home','Home'],['outages','Outages'],['library','UWPC'],['trainer','Trainer'],['reports','Reports'],['inbox','Inbox']];
   const titles = {...Object.fromEntries(menuViews),new:'New outage'};
   const main=$('main');
   const date = value => value ? new Date(value).toLocaleString('en-CA',{month:'short',day:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}) : 'Unscheduled';
@@ -621,6 +621,7 @@
     shell(view);document.title=(view==='home'?'Outages':titles[view])+' · Outage Manager';
     try{
       if(view==='home'||view==='outages'){state={tab:'upcoming',offset:0,sort:'start',direction:'asc'};regHome();}
+      else if(view==='trainer'){main.innerHTML=head('Trainer');const trainer=await import('./outage-trainer.js');if(epoch===stamp)await trainer.mount(main);}
       else if(view==='new')await newOutage(stamp);
       else if(view==='inbox')await inbox(stamp);
       else if(view==='reports')await reports(stamp,sub);

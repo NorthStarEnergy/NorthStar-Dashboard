@@ -1,3 +1,7 @@
+## 20261128-simulator-ratings
+
+Updated equipment ratings and modeled feeder loading in both switching trainers. See the [release notes](packets/2026-11-28-simulator-ratings.md).
+
 ## 20261128-agent-and-reports
 
 Released the browser and desktop Agent changes and the operator Excel workbook. See the [release notes](packets/2026-11-28-agent-and-reports.md).

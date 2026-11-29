@@ -381,8 +381,10 @@ class ComplexSession(Session):
                 if self.sim_time_ms>=s.get('nextScanMs',0):
                     s['reportedPosition']=s['position'] if s.get('quality')=='good' else None;s['observedSimTimeMs']=self.sim_time_ms;s['nextScanMs']=self.sim_time_ms+500
             if d['type']=='generator':
-                kv=next(n['nominalKVLL'] for n in self.model['nodes'] if n['nodeId']==d['terminals'][0]['nodeId'])
-                s['currentA']=math.hypot(s['activeMW'],s['reactiveMvar'])*1000/(math.sqrt(3)*max(.1,s['voltagePu']*kv)) if s['sequenceState']=='ONLINE' else 0
+                terminal_kv=result['nodes'][d['terminals'][0]['nodeId']]['voltageKVLL']
+                output=result['generation'].get(d['equipmentId'])
+                s['currentA']=(math.hypot(output['activeMW'],output['reactiveMvar'])*1000 /
+                               (math.sqrt(3)*terminal_kv)) if output and terminal_kv>0 else 0
         # An open-breaker READY unit is not a station island. Track the units
         # actually supplying buses, so another grid-connected unit cannot satisfy reconnection.
         tracked=self.unit.setdefault('islandedUnits',[])

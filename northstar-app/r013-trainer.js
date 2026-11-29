@@ -115,6 +115,27 @@
     const terminals=d.terminals.map(t=>{const n=s.electrical.nodes[t.nodeId];return `<p>${esc(t.nodeId)}: ${number(n?.voltageKVLL)} kV · ${number(n?.frequencyHz)} Hz · ${n?.gridConnected?'GRID':'NO GRID'}</p>`;}).join('');
     const latest=[...s.commands].reverse().find(c=>c.equipmentId===id);
     $('.r013-values').innerHTML=`<p><strong>${d.controlBlocked?'UNRESOLVED · CONTROLS BLOCKED':esc(d.reportedPosition||d.sequenceState||'SIMULATED')}</strong></p>${terminals}${d.type==='generator'?`<p>${number(d.activeMW)} MW · ${number(d.reactiveMvar)} Mvar · ${number(d.currentA)} A</p><p>Training limit ${d.parameters.ratedMW} MW; source nameplate ${d.parameters.ratedMVA} MVA</p><p>Auxiliaries: assumed available; supply wiring unresolved.</p>`:''}${d.sync?.phaseDifferenceDegrees!==undefined?`<p>Sync difference: ${number(d.sync.phaseDifferenceDegrees)}° / ${number(d.sync.frequencyDifferenceHz)} Hz / ${number(d.sync.voltageDifferencePu)} pu</p>`:''}${latest?`<p>Last command: ${esc(latest.action)} · ${esc(latest.lifecycle)}${latest.failureReason?' · '+esc(latest.failureReason):''}</p>`:''}`;
+    const p=d.parameters;
+    const values=$('.r013-values');
+    const add=text=>{const row=document.createElement('p');row.textContent=text;values.append(row);};
+    const branchId=p.meteredBranch || id;
+    const branchDevice=p.meteredBranch ? find(branchId) : d;
+    const flow=s.electrical.branches?.[branchId];
+    if(p.meteredBranch || d.type==='transformer_2w'){
+      if(flow){
+        add(`Simulated flow from terminal 1 to 2: ${number(flow.activeMW)} MW · ${number(flow.reactiveMvar)} Mvar`);
+        add(d.type==='transformer_2w'
+          ? `Simulated primary / secondary: ${number(flow.currentA)} / ${number(flow.secondaryCurrentA)} A`
+          : `Simulated feeder current: ${number(flow.currentA)} A`);
+      }else add('No solved branch flow available.');
+    }
+    if(branchDevice?.parameters.circuitLimitA)add(`Documented circuit limit: ${branchDevice.parameters.circuitLimitA} A`);
+    if(p.nameplateKV)add(`Nameplate: ${[].concat(p.nameplateKV).join(' / ')} kV`);
+    if(p.coolingRatingsMVA)add(`Cooling-stage ratings: ${p.coolingRatingsMVA.join(' / ')} MVA`);
+    if(id==='IS-T1' && p.nameplateKV)add(`Transformer rating: ${p.ratedMVA} MVA`);
+    if(p.secondaryRatedA)add(`LV winding rating: ${p.secondaryRatedA} A`);
+    if(p.busContinuousA)add(`Associated LV bus continuous rating: ${p.busContinuousA} A`);
+    if(p.normalTapMode)add('Documented normal tap control: manual. Tap position and step size unverified.');
     update();
   }
   shell.addEventListener('click',e=>{

@@ -149,10 +149,39 @@ def build():
         elif id.startswith('IS-L') and id.endswith('-HV'):d['label']='IS 52-L'+id[4]+' HV'
         elif id=='IS-L2-LV':d['label']='IS 52-L2 LV'
         elif d['type']=='breaker' and '-52G' in id:d['label']=id.replace('TF-','TW ').replace('IS-','IS ').replace('IR-','IR ').replace('52G','52-G')
-    model=dict(schemaVersion='northstar.switching-model.v1',modelId='SIM-IS-TW-IR-R013',revision=2,
+    # FLC-2.1-C-07 Rev 02, pp. 4–8. Thermal limits describe capability,
+    # while branch current and operating voltage come from the solver.
+    by_id = {device['equipmentId']: device for device in equipment}
+    def record(device_id, **values):
+        device = by_id[device_id]
+        device['parameters'].update(values)
+        device['sourceRefs'].append('flc-c07-rev02')
+
+    for station, limit in [('IS', 315), ('TF', 1060), ('IR', 1060)]:
+        for feeder in [1, 2]:
+            branch = f'{station}-LINE{feeder}'
+            record(branch, circuitLimitA=limit)
+            record(f'CTS-{station}L{feeder}', meteredBranch=branch)
+    for transformer in ['T4', 'T7', 'T8', 'T9']:
+        high_voltage = transformer in ['T4', 'T7']
+        stages = [45, 60, 75] if high_voltage else [30, 45, 60]
+        record('IR-' + transformer, coolingRatingsMVA=stages, ratedMVA=stages[-1],
+               nameplateKV=[230, 115] if high_voltage else [245, 12.5],
+               normalTapMode='manual')
+        if not high_voltage:
+            record('CTS-' + transformer + '-LV', busContinuousA=3000)
+            by_id['IR-' + transformer]['parameters']['secondaryRatedA'] = 2770
+    record('IS-T1', ratedMVA=24, nameplateKV=[120, 12.5])
+    record('IS-T2', nameplateKV=[120, 12.5])
+    for generator in (d for d in equipment if d['type'] == 'generator'):
+        p = generator['parameters']
+        kv = 13 if p['station'] == 'TF' else .6 if p['station'] == 'IR' and p['unitNumber'] >= 11 else 12
+        record(generator['equipmentId'], nameplateKV=kv)
+    model=dict(schemaVersion='northstar.switching-model.v1',modelId='SIM-IS-TW-IR-R013',revision=3,
         label='Island / Twin / Iroquois — r013 draft',synthetic=True,siteId=None,readiness='draft_site_model',
         nodes=nodes,equipment=equipment,tags=[],drawingBindings=bindings,
         sourceRefs=[dict(sourceId='user-20261105-600v',description='User confirmed G11/G12/G13 common 600 V bus through a 12.5/0.6 kV transformer and IR 52-L3 to IR Bus 2; transformer tag/rating/protection not supplied.'),dict(sourceId='r013',description='Recovered IR-Visual-Demo-r013; conceptual SOP grouping, not as-built verified.'),
+                    dict(sourceId='flc-c07-rev02',description='FLC-2.1-C-07 Rev 02, 2025-04-16, pp. 4–8. Equipment ratings, cooling stages, circuit limits and normal tap control mode.'),
                     dict(sourceId='assumptions',description='All dynamics, impedances, initial positions, loads and available auxiliaries are training assumptions.')],
         assumptions=dict(baseMVA=100,frequencyHz=60,auxiliariesAvailable=True,
             topology='r013 source-qualified topology; unresolved paths omitted',
