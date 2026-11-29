@@ -6,7 +6,7 @@ Open `daily-report-automation.html` from Water collection → Daily report. Auth
 
 Initial schedule: **06:30 America/New_York**, adjusting automatically for daylight saving time. The worker runs inside the NorthStar backend. Hourly retries continue until noon Eastern (configurable: none, 30, 60 or 120 minutes). A missed start produces one catch-up draft when the backend returns. SQLite stores the queue, settings, run history and configuration audit under private `data/daily-report/`; duplicate slots and overlapping manual jobs are suppressed. Provider Retry-After cooldowns persist across restarts. Interrupted jobs are shown as interrupted. No emails or workbook macros execute.
 
-07:00 gauge sampling uses **America/New_York (Eastern)**, confirmed by the user. Operators can change it in the schedule controls if future reporting requirements change. The 06:30 draft cannot contain later 07:00 readings: these remain pending. Water samples must be at or before the requested instant and no more than 15 minutes earlier. Precipitation is the previous provider reporting day, not a generic rolling 24-hour total. Rainy River temperature is the latest published current-day sample in fixed EST, explicitly requiring review of the intended report statistic.
+A draft scheduled before 07:00 gets a separate morning refresh at 07:00 in the reading timezone, even with periodic retries disabled. Each collection uses the latest available published readings and retains observation times. Gauge values in the first draft can predate 06:30. Precipitation represents a completed provider reporting day. Review observation dates and stale flags before using the operator workbook.
 
 ## Public inputs
 
@@ -19,7 +19,7 @@ Twenty-one connected destinations from West 2026 Daily_Input:
 - D21: Timmins Weatherstats daily precipitation, validating millimetres, daily product and zero-based provider month.
 - D26: Wateroffice 05PC021 parameter 5 water temperature. Units are checked; this is an output without provider quality assurance.
 
-Three destinations remain explicitly blocked: Raft Lake D5 needs authorized NOAA access/decoder; D23:D24 MNR North-WEST/North-EAST forecasts require OPS/BPS access. Cogen PDFs, International Falls email and internal unit runtime are deferred. Missing/trace/zero are distinct. Alias, stage datum and Rouyn/LaSarre label conflicts remain visible for operational review. Collected values are separate review drafts; the original WaterDB and PostgreSQL operating datasets are not modified.
+Raft Lake D5 uses the NOAA source. Two destinations remain access-dependent: D23:D24 MNR North-WEST/North-EAST forecasts require OPS/BPS access. Cogen PDFs, International Falls email and internal unit runtime are deferred. Missing/trace/zero are distinct. Alias, stage datum and Rouyn/LaSarre label conflicts remain visible for operational review. Collected values are separate review drafts; the original WaterDB and PostgreSQL operating datasets are not modified.
 
 ## Forecasts and graphs
 

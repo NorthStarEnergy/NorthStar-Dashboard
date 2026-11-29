@@ -1,3 +1,7 @@
+## 20261128-agent-and-reports
+
+Released the browser and desktop Agent changes and the operator Excel workbook. See the [release notes](packets/2026-11-28-agent-and-reports.md).
+
 ## 20261118-menu-theme
 
 Matched standalone tool entries to the native NorthStar menu buttons. See [packet](packets/2026-11-18-menu-theme.md).

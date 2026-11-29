@@ -5,6 +5,8 @@ body .app .ai-launch,body .app>aside .ai-launch{display:none!important}
 body .ai-launch #aiOpen{display:grid;place-items:center}
 body .ai-launch #aiOpen .northstar-ai-icon{display:block;width:18px;height:18px;object-fit:contain;transition:filter .18s ease}
 body .ai-launch #aiOpen.is-thinking .northstar-ai-icon{animation:northstar-ai-thinking-spin 2.2s linear infinite;filter:drop-shadow(0 0 3px #b6e4ff)}
+html.northstar-agent-working #sideNav [data-tab="assistant"] .northstar-nav-icon{animation:northstar-ai-thinking-spin 1.25s linear infinite;transform-origin:center}
+@media(prefers-reduced-motion:reduce){html.northstar-agent-working #sideNav [data-tab="assistant"] .northstar-nav-icon{animation:none;outline:1px dotted currentColor;border-radius:50%}}
 @keyframes northstar-ai-thinking-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){body .ai-launch #aiOpen.is-thinking .northstar-ai-icon{animation:none}}
 body .app>aside .brand.brand-home{grid-template-columns:30px minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;column-gap:8px!important}

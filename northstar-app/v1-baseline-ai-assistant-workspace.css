@@ -1132,3 +1132,16 @@ body .ai-assistant-sidebar .ai-assistant-chat:is(:hover, .active) { background: 
 #assistantWorkspace .ai-assistant-settings-drawer>summary{display:grid;place-items:center;width:32px;height:30px;padding:0;font-size:17px;list-style:none;cursor:pointer}
 #assistantWorkspace .ai-assistant-settings-drawer>summary::-webkit-details-marker{display:none}
 #assistantWorkspace .ai-assistant-back:focus-visible,#assistantWorkspace .ai-assistant-new:focus-visible,#assistantWorkspace .ai-assistant-settings-drawer>summary:focus-visible{outline:2px solid #a8e5ff;outline-offset:2px}
+
+.ai-chat-spinner { display:inline-block; width:.8em; height:.8em; margin-right:.45em; vertical-align:middle; border:2px solid #82929d; border-top-color:currentColor; border-radius:50%; animation:ai-chat-turn .8s linear infinite; }
+@keyframes ai-chat-turn { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion:reduce) { .ai-chat-spinner { animation:none; } }
+
+#assistantWorkspace .ai-assistant-compose { display:flex; flex-direction:column; align-items:stretch; gap:6px; position:relative; padding:12px; border-radius:18px; background:#242629; border:1px solid #43464a; }
+#assistantWorkspace .ai-assistant-compose textarea { display:block; box-sizing:border-box; width:100%; resize:vertical; min-height:42px; max-height:22vh; padding:2px 4px; color:#f2f3f4; background:transparent; border:0; font:14px/1.5 system-ui,sans-serif; }
+#assistantWorkspace .ai-composer-tools { display:flex; flex-wrap:wrap; align-items:center; gap:4px; }
+#assistantWorkspace .ai-composer-tools > label { display:flex; min-width:0; }
+#assistantWorkspace .ai-composer-tools select.ai-assistant-model-select { width:auto; max-width:min(32vw,180px); background:#303237; color:#eee; border:0; border-radius:8px; padding:4px; font:12px system-ui,sans-serif; }
+#assistantWorkspace .ai-composer-space { flex:1; }
+#assistantWorkspace .ai-composer-tools [data-ai-send] { border-radius:50%; width:32px; height:32px; min-width:32px; padding:0; background:#f2f3f4; color:#161719; font:600 19px/1 system-ui,sans-serif; }
+#assistantWorkspace .ai-composer-tools .ai-assistant-settings-drawer[open] { flex-basis:auto; }

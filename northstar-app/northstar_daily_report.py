@@ -55,6 +55,11 @@ def schedule_slot(value,now):
     # One catch-up draft after downtime; later hourly retries stop at noon Eastern.
     elapsed=int((local-start).total_seconds()//60)
     index=elapsed//value['retryMinutes'] if value['retryMinutes'] and local.hour<12 else 0
+    reading_time = now.astimezone(ZoneInfo(value['readingTimezone'])).replace(hour=7, minute=0, second=0, microsecond=0)
+    if start < reading_time <= local and local.hour < 12:
+        retry_time = start + timedelta(minutes=index * value['retryMinutes'])
+        if retry_time <= reading_time:
+            return f'{local.date()}:morning-refresh'
     return f'{local.date()}:{index}'
 def enqueue(actor,slot=None,now=None):
     now=now or now_utc();cfg=config()
@@ -106,6 +111,8 @@ def prepare(row):
     subprocess.run([cfg.get('node','node'),str(ROOT/'scripts'/'capture-daily-report.cjs'),str(directory/'capture-input.private.json')],
                    env=env,cwd=ROOT,check=True,timeout=600,capture_output=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     captures=json.loads((directory/'captures.json').read_text(encoding='utf-8'))
+    from northstar_operator_packet import build
+    build(directory/'operator-report.xlsx',directory,fields,captures)
     proof=workbook.refresh(template_copy,directory/'report-images-only.xlsm',{r['id']:directory/r['file'] for r in captures})
     write_json(directory/'verification.json',proof)
     return 'ready' if all(r['status']=='captured' for r in captures) and all(f['status'] in ('collected','trace') for f in fields['fields']) else 'partial'
@@ -145,7 +152,7 @@ def detail(rid):
         if p.exists():
             try:item[key]=json.loads(p.read_text(encoding='utf-8'))
             except (ValueError,OSError):pass
-    for name in ('inputs.csv','inputs.json','report-images-only.xlsm','verification.json'):
+    for name in ('operator-report.xlsx','inputs.csv','inputs.json','report-images-only.xlsm','verification.json'):
         if (directory/name).exists() and (name!='report-images-only.xlsm' or item['state'] in ('ready','partial')):item['files'].append(name)
     return item
 def download(rid,name):

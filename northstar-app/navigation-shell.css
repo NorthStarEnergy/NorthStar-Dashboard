@@ -42,3 +42,10 @@ html body.ns-ai-mode.ns-ai-mode #assistantWorkspace :is(.ai-assistant-conversati
 #assistantWorkspace .ai-assistant-model-picker select:disabled{color:#a5b4bd}
 @media(max-width:700px){#assistantWorkspace .ai-assistant-model-picker{gap:4px;max-width:75%}#assistantWorkspace .ai-assistant-model-picker select{width:155px}html body.ns-ai-mode.ns-ai-mode #assistantWorkspace .ai-assistant-compose{gap:4px;margin:6px;padding:5px}html body.ns-ai-mode.ns-ai-mode #assistantWorkspace .ai-assistant-compose button{min-width:28px;padding:6px}html body.ns-ai-mode.ns-ai-mode #assistantWorkspace .ai-assistant-compose input{width:0}}
 html body.ns-ai-mode.ns-ai-mode .layout-toolbar{display:none!important}
+
+html body .app > aside #sideNav > :is(#operatorBookMenu, #nsSectionModuleMenu, #buildViewV3Menu, div, details) :is(button:not(.ns-tree-toggle), a),
+html body .app > aside #sideNav > div summary {
+  font: 700 calc(16px * var(--ns-font-scale, 1))/1.25 Arial, sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: normal !important;
+}

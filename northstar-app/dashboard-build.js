@@ -39,6 +39,7 @@
   const applyAssistantThinkingState = () => {
     const assistantControl = document.getElementById('aiOpen');
     const thinking = activeAssistantRequests > 0;
+    document.documentElement.classList.toggle('northstar-agent-working', thinking);
     if (assistantControl) {
       assistantControl.classList.toggle('is-thinking', thinking);
       assistantControl.classList.toggle('has-answer', assistantHasAnswer && !thinking);
@@ -46,9 +47,7 @@
       assistantControl.title = thinking ? 'AGENT is thinking' : assistantHasAnswer ? 'AGENT has a new answer' : 'Open AGENT';
       assistantControl.setAttribute('aria-label', thinking ? 'AGENT is thinking' : assistantHasAnswer ? 'Open AGENT with a new answer' : 'Open AGENT');
     }
-    document.querySelectorAll('.app>aside .brand-home-control img').forEach(logo => {
-      logo.classList.toggle('is-ai-thinking', thinking);
-    });
+
   };
 
   const setAssistantIcon = () => {
@@ -159,6 +158,8 @@
 
     const brandIcon = home.querySelector('img');
     if (brandIcon) {
+      brandIcon.src = 'favicon.png?v=20261004-blue-pearl-v2';
+      brandIcon.alt = 'NorthStar';
       const menuButton = document.createElement('button');
       menuButton.type = 'button';
       menuButton.className = 'northstar-ai-menu-toggle';

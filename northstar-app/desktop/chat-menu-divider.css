@@ -1,0 +1,46 @@
+.ns-chat-menu-divider {
+  display:none; position:fixed; top:0; bottom:0; width:8px; z-index:1101;
+  cursor:col-resize; touch-action:none; user-select:none; outline:none;
+}
+.ns-chat-menu-divider::after {
+  content:""; position:absolute; inset:0 auto 0 0; width:2px; background:#59626d;
+}
+.ns-chat-menu-divider:is(:hover,:focus-visible)::after,
+.ns-chat-menu-dragging .ns-chat-menu-divider::after { width:3px; background:#88bee1; }
+body.ns-chat-menu-dragging, body.ns-chat-menu-dragging * { cursor:col-resize!important; user-select:none!important; }
+
+body.ns-ai-mode:not(.ns-ai-nav-open) > .ns-chat-menu-divider {
+  display:block; left:var(--ns-default-rail,148px);
+}
+body.ns-ai-mode.ns-chat-menu-sized:not(.ns-ai-nav-open) {
+  --ns-default-rail:var(--ns-chat-menu-width)!important;
+  --bv3-rail-width:var(--ns-chat-menu-width)!important;
+}
+body.ns-development-window.ns-chat-menu-sized {
+  grid-template-columns:var(--ns-chat-menu-width) minmax(0,1fr);
+}
+.ns-development-window > main { position:relative; }
+.ns-development-window > main > .ns-chat-menu-divider { position:absolute; display:block; left:0; }
+
+.ns-chat-menu-toggle {
+  display:none; align-items:center; justify-content:center; box-sizing:border-box;
+  width:28px; height:28px; padding:0; border:1px solid #50555b;
+  border-radius:6px; color:#d6d9de; background:#292b2f; cursor:pointer; z-index:1101;
+}
+.ns-chat-menu-toggle:hover, .ns-chat-menu-toggle:focus-visible { color:white; border-color:#88bee1; }
+body.ns-ai-mode:not(.ns-ai-nav-open) > .ns-chat-menu-toggle {
+  display:flex; position:fixed; left:calc(var(--ns-default-rail,148px) + 8px); top:calc(var(--ns-ai-top,115px) + 4px);
+}
+body.ns-ai-mode:not(.ns-ai-nav-open) #assistantWorkspace .ai-assistant-conversation-head { padding-left:44px; }
+.ns-development-window > main > .ns-chat-menu-toggle { display:flex; position:absolute; top:8px; left:8px; }
+.ns-development-window > main > header { padding-left:46px; }
+.ns-chat-menu-collapsed .ns-chat-menu-chevron { transform:translateX(25px) scaleX(-1); }
+
+/* Keep the dashboard's separate 14px navigation opener accessible. */
+body.ns-ai-mode.ns-chat-menu-collapsed:not(.ns-ai-nav-open) {
+  --ns-default-rail:14px!important; --bv3-rail-width:14px!important;
+}
+html body.ns-ai-mode.ns-chat-menu-collapsed #assistantWorkspace .ai-assistant-sidebar { display:none!important; }
+body.ns-development-window.ns-chat-menu-collapsed { grid-template-columns:minmax(0,1fr); }
+.ns-development-window.ns-chat-menu-collapsed > aside { display:none; }
+body.ns-chat-menu-collapsed .ns-chat-menu-divider { display:none!important; }

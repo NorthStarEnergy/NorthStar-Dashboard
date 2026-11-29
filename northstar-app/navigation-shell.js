@@ -23,6 +23,9 @@
   try{if(!window.NorthstarResearchCatalog)await load('v1-baseline-research-catalog.js');if(!window.NorthstarLibraryRender)await load('library-renderer.js');await load('library.js');}catch{shadow.getElementById('main').textContent='Library could not load. Reload to try again.';}
  }
  function start(){aside=document.querySelector('.app>aside');if(!aside)return;
+  const dividerScript=document.createElement('script');
+  dividerScript.src='desktop/chat-menu-divider.js';
+  document.head.append(dividerScript);
   bar=document.createElement('button');bar.id='nsAiNavToggle';bar.type='button';bar.hidden=true;bar.setAttribute('aria-controls','sideNav');bar.onclick=()=>{opened=!opened;update();};document.body.append(bar);
   document.addEventListener('click',e=>{const button=e.target.closest('#sideNav [data-tab]');if(!e.isTrusted||!button||button.classList.contains('ns-demo-restricted'))return;
    if(button.dataset.tab!=='tools'&&document.body.classList.contains('ns-library-shell')){document.body.classList.remove('ns-library-shell');document.title=shellTitle;const u=new URL(location.href);['nsLibrary','item','file','q','type'].forEach(k=>u.searchParams.delete(k));history.replaceState(null,'',u);}

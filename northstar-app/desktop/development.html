@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Develop NorthStar</title>
+<style>
+:root{color-scheme:dark;font:14px/1.5 system-ui,sans-serif;color:#eceef0;background:#202124}
+*{box-sizing:border-box}body{margin:0;height:100vh;display:grid;grid-template-columns:clamp(150px,24vw,245px) minmax(0,1fr)}
+aside{background:#18191b;border-right:1px solid #303235;padding:18px 12px;overflow:auto}
+button,input,textarea,select{font:inherit;color:inherit}button,summary{cursor:pointer}button{border:0;border-radius:8px;background:transparent;padding:7px 10px;text-align:left}
+aside button{width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}button:hover,button[aria-current=true]{background:#303236}button:disabled{opacity:.55}
+h2{font-size:12px;font-weight:500;color:#aaadb3;margin:22px 10px 6px}main{min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+header{border-bottom:1px solid #343539;padding:12px 22px}h1{font-size:15px;font-weight:550;margin:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+section{overflow:auto;padding:20px clamp(16px,5vw,80px)}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}.user{margin-left:auto;background:#303236;padding:10px 15px;border-radius:14px;width:fit-content;max-width:90%}
+form{position:relative;margin:10px clamp(12px,3vw,45px) 18px;padding:12px;border:1px solid #47494d;border-radius:18px;background:#292a2d}
+textarea{width:100%;resize:vertical;height:60px;max-height:24vh;background:transparent;border:0;padding:2px 5px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:5px}.tools input,.tools select,summary{max-width:165px;border:0;border-radius:7px;background:#343539;padding:5px 7px;font-size:12px}
+#model{width:135px}summary{list-style:none}.popover{position:absolute;bottom:48px;left:10px;display:grid;gap:10px;border:1px solid #494b50;border-radius:10px;background:#292b30;padding:12px;box-shadow:0 6px 18px #0005}
+#send{margin-left:auto;width:32px;height:32px;border-radius:50%;text-align:center;padding:0;color:#171819;background:#f3f3f3;font-size:20px}
+[aria-busy=true]::before{content:'';display:inline-block;width:.75em;height:.75em;margin-right:.5em;border:2px solid #858991;border-top-color:white;border-radius:50%;animation:spin .9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){[aria-busy=true]::before{animation:none}}
+@media(max-width:570px){body{grid-template-columns:110px minmax(0,1fr)}aside{padding:12px 4px}.tools input,.tools select{max-width:100px}}
+</style>
+<aside><button id="new" type="button">＋ New chat</button><h2>Chats</h2><nav aria-label="Development chats"></nav></aside>
+<main><header><h1>Develop NorthStar</h1></header>
+<section role="log" aria-label="Development conversation"></section>
+<form><textarea id="prompt" aria-label="Development request" placeholder="Ask about NorthStar or describe a change…" required></textarea>
+<div class="tools"><details><summary aria-label="Workspace settings" title="Workspace settings">⚙</summary>
+<div class="popover"><label>Workspace access <select id="access"><option value="workspace-write">Read and edit</option><option value="read-only">Read only</option></select></label>
+<label><input type="checkbox" id="web" checked> Search the live web</label></div></details>
+<input id="model" aria-label="Model" list="models" placeholder="Default model"><datalist id="models"></datalist>
+<select id="effort" aria-label="Reasoning depth"><option value="">Default reasoning</option><option>none</option><option>minimal</option><option>low</option><option>medium</option><option>high</option><option>xhigh</option><option>max</option><option>ultra</option></select>
+<button id="send" aria-label="Send" title="Send (Enter)">↑</button></div></form></main>
+<script src="chat-menu-divider.js" data-surface="desktop"></script><script src="development.js"></script></html>

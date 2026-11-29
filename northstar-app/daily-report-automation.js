@@ -66,7 +66,7 @@ window.northstarReportPDF = async function(run) {
 };
 
 (()=>{'use strict';
-const $=id=>document.getElementById(id);let current=null,busy=false,dirty=false,exporting=false;
+const $=id=>document.getElementById(id);let requestedRun=null;let current=null,busy=false,dirty=false,exporting=false;
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 async function api(route,body){const r=await fetch('/api/daily-report/'+route,{credentials:'same-origin',cache:'no-store',...(body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})});const j=await r.json();if(!r.ok)throw Error(j.error||'Request failed');return j;}
 function notice(error){$('notice').hidden=!error;$('notice').textContent=error||'';}
@@ -77,17 +77,18 @@ function showFields(){const body=$('fields');body.replaceChildren();const q=$('f
  if(!rows.length){const td=node('td','No inputs yet. Run a refresh to prepare a review draft.');td.colSpan=6;const tr=node('tr');tr.append(td);body.append(tr);}}
 function renderRun(){$('exportPdf').disabled=exporting||!current||['queued','running'].includes(current.state);showFields();$('captures').replaceChildren();$('downloads').replaceChildren();if(!current){$('runStatus').textContent='No reports have been prepared.';return;}
  $('runStatus').textContent=`${current.day} · ${current.state} · started ${new Date(current.created).toLocaleString()}${current.error?' · '+current.error:''}`;
- const labels={'inputs.csv':'Input CSV','inputs.json':'Input JSON','report-images-only.xlsm':'Download image-only report','verification.json':'Preservation check'};
+ const labels={'operator-report.xlsx':'Download operator workbook','inputs.csv':'Input CSV','inputs.json':'Input JSON','report-images-only.xlsm':'Download image-only report','verification.json':'Preservation check'};
  for(const name of current.files||[]){const a=node('a',labels[name]||name);a.href=file(current.id,name);$('downloads').append(a);}
  const weatherOrder=['atikokan','fort-frances','kenora','la-sarre','iroquois-falls','smooth-rock-falls','kapuskasing','dokis','lachute','pont-rouge'];
  const captureOrder=c=>Number.isFinite(c.reportOrder)?c.reportOrder:weatherOrder.includes(c.id)?weatherOrder.indexOf(c.id):100;
  for(const c of [...(current.captures||[])].sort((a,b)=>captureOrder(a)-captureOrder(b))){const card=node('article',null,'capture-card');const header=node('header');header.append(node('strong',c.id.replace(/^flow-/,'Flow · ').replaceAll('-',' ')),node('span',c.status,'status-pill status-'+c.status));card.append(header);const img=node('img');img.src=file(current.id,c.file);img.alt=c.id+' '+(c.status==='captured'?'provider capture':'unavailable notice');img.loading='lazy';card.append(img,node('small','Captured '+new Date(c.capturedAt).toLocaleString()),source(c.url));if(c.message)card.append(node('p',c.message));$('captures').append(card);}}
-async function load(){if(busy)return;busy=true;try{const data=await api('status');$('connection').textContent='Connected';$('refresh').disabled=!data.configured||data.runs.some(r=>['queued','running'].includes(r.state));$('refresh').textContent=data.runs.some(r=>['queued','running'].includes(r.state))?'Pulling daily report…':'↻ Pull daily report now';$('limitation').textContent=data.limitation;$('template').textContent=data.configured?'Template snapshot: '+data.template:'Local report template is not configured.';
+async function load(){if(busy)return;busy=true;try{const data=await api('status');$('connection').textContent='Connected';$('refresh').disabled=!data.configured||data.runs.some(r=>['queued','running'].includes(r.state));$('refresh').textContent=data.runs.some(r=>['queued','running'].includes(r.state))?'Pulling daily report…':'Generate Excel report';$('limitation').textContent=data.limitation;$('template').textContent=data.configured?'Template snapshot: '+data.template:'Local report template is not configured.';
  if(!dirty){$('enabled').checked=data.settings.enabled;$('time').value=data.settings.time;$('retry').value=data.settings.retryMinutes;$('readingTimezone').value=data.settings.readingTimezone;}
- const previous=$('runs').value;$('runs').replaceChildren();for(const r of data.runs){const o=node('option',`${r.day} · ${r.state} · ${new Date(r.created).toLocaleTimeString()}`);o.value=r.id;$('runs').append(o);}if(data.runs.some(r=>r.id===previous))$('runs').value=previous;
+ const previous=$('runs').value;$('runs').replaceChildren();for(const r of data.runs){const o=node('option',`${r.day} · ${r.state} · ${new Date(r.created).toLocaleTimeString()}`);o.value=r.id;$('runs').append(o);}if(requestedRun) runs.value=requestedRun;else if(data.runs.some(r=>r.id===previous))$('runs').value=previous;
  current=$('runs').value?await api('run?id='+encodeURIComponent($('runs').value)):null;renderRun();
+ if(requestedRun && current?.id===requestedRun && !['queued','running'].includes(current.state)){requestedRun=null;if(current.files.includes('operator-report.xlsx')){const a=node('a');a.href=file(current.id,'operator-report.xlsx');a.download='NorthStar-operator-'+current.day+'.xlsx';document.body.append(a);a.click();a.remove();}else notice(current.error||'Workbook preparation failed.');}
  }catch(e){$('connection').textContent='Unavailable';notice(e.message);}finally{busy=false;}}
- $('refresh').onclick=async()=>{notice('');$('refresh').disabled=true;try{await api('refresh',{});$('runs').replaceChildren();}catch(e){notice(e.message);}await load();};
+ $('refresh').onclick=async()=>{notice('');$('refresh').disabled=true;try{requestedRun=(await api('refresh',{})).id;$('runs').replaceChildren();}catch(e){notice(e.message);}await load();};
  $('schedule').oninput=()=>{dirty=true;};$('schedule').onsubmit=async e=>{e.preventDefault();try{await api('settings',{enabled:$('enabled').checked,time:$('time').value,timezone:'America/New_York',readingTimezone:$('readingTimezone').value,retryMinutes:Number($('retry').value)});dirty=false;notice('Schedule saved.');await load();}catch(err){notice(err.message);}};
  $('exportPdf').onclick=async()=>{
    if(exporting||!current||['queued','running'].includes(current.state))return;

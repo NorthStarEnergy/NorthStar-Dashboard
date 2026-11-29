@@ -1934,7 +1934,7 @@ class Handler(SimpleHTTPRequestHandler):
             report = self.path.startswith("/api/daily-report/")
             if report and self.command == "GET" and self.path.split("?", 1)[0] == "/api/daily-report/file":
                 file = daily_report.download(params.get("id", ""), params.get("name", ""))
-                content_type = {".png": "image/png", ".csv": "text/csv; charset=utf-8", ".json": "application/json", ".xlsm": "application/vnd.ms-excel.sheet.macroEnabled.12"}[file.suffix]
+                content_type = {".png": "image/png", ".csv": "text/csv; charset=utf-8", ".json": "application/json", ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", ".xlsm": "application/vnd.ms-excel.sheet.macroEnabled.12"}[file.suffix]
                 self._send_binary(file.read_bytes(), content_type, file.name, inline=file.suffix == ".png")
                 return
             dispatcher = daily_report.request if report else water_collection.request if collector else data_workspace.request
@@ -3988,6 +3988,17 @@ class Handler(SimpleHTTPRequestHandler):
 
     def _ai_query(self) -> None:
         payload = self._json_body()
+        can_develop = self._demo_role() == auth.ROLE_OPERATOR and (self._demo_actor() or "").casefold() == "ryan"
+        if payload.get("action") == "applySourceEdit":
+            if not can_develop or self._cross_origin_write():
+                self._send_json({"error": "Dashboard workspace owner required"}, 403)
+                return
+            from northstar_source_tools import apply_edit
+            try:
+                self._send_json(apply_edit(self._operator_actor(), str(payload.get("proposalId") or "")))
+            except (OSError, ValueError) as exc:
+                self._send_json({"error": str(exc)}, 409)
+            return
         question = str(payload.get("question") or payload.get("message") or "").strip()
         scope = str(payload.get("context_scope") or payload.get("scope") or "general").strip().lower()
         actor = self._operator_actor()
@@ -4056,6 +4067,7 @@ class Handler(SimpleHTTPRequestHandler):
                 site_id=site_id,
                 reference_mode=payload.get("referenceMode", False),
                 conversation_history=conversation_history,
+                source_access=can_develop,
                 source_mode=str(payload.get("sourceMode") or "auto"),
             )
         except ai.AssistantUnavailable as exc:
@@ -4115,7 +4127,7 @@ class Handler(SimpleHTTPRequestHandler):
                     "reasoning_effort": response.get("reasoning_effort", ""),
                 },
             )
-            event_register.record_chat(str(response.get("answer") or "No answer was returned."), "Operations AI", conversation_id, outcome="answer", causation_id=question_id)
+            event_register.record_chat("Dashboard source inspected" if response.get("researchMode") == "repository" else str(response.get("answer") or "No answer was returned."), "Operations AI", conversation_id, outcome="answer", causation_id=question_id)
             response = {**response, "conversationId": conversation_id, "messageId": assistant_message["id"]}
         self._send_json(response)
 

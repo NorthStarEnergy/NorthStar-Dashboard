@@ -283,7 +283,7 @@
   }
 
   function settingsMarkup() {
-    return `<details class="ai-assistant-settings-drawer ai-assistant-compose-settings"><summary aria-label="Chat settings" title="Chat settings">⚙</summary><div class="ai-assistant-settings" aria-label="Chat settings"><a class="ai-assistant-library-link" href="knowledge-library.html">Knowledge library</a><label>PLANT<select data-ai-site aria-label="Knowledge plant"><option value="">All permitted plants</option></select></label><label>SOURCES<select data-ai-reference aria-label="Source mode"><option value="current">Current sources and records</option><option value="reference">Reviewed reference only</option></select></label><label>RESEARCH<select data-ai-research aria-label="Research sources"><option value="auto">Internal + web when useful</option><option value="web">Search public web</option><option value="internal">Internal only</option></select></label><label>REASONING DEPTH<select class="ai-assistant-model-select" data-ai-effort aria-label="Reasoning depth"><option value="">Loading options…</option></select></label></div></details>`;
+    return `<details class="ai-assistant-settings-drawer ai-assistant-compose-settings"><summary aria-label="Chat settings" title="Chat settings">⚙</summary><div class="ai-assistant-settings" aria-label="Chat settings"><a class="ai-assistant-library-link" href="knowledge-library.html">Knowledge library</a><label>PLANT<select data-ai-site aria-label="Knowledge plant"><option value="">All permitted plants</option></select></label><label>SOURCES<select data-ai-reference aria-label="Source mode"><option value="current">Current sources and records</option><option value="reference">Reviewed reference only</option></select></label><label>RESEARCH<select data-ai-research aria-label="Research sources"><option value="auto">Internal + web when useful</option><option value="web">Search public web</option><option value="internal">Internal only</option><option value="repository">Dashboard code · share excerpts with OpenAI</option></select></label></div></details>`;
   }
 
   function eventFilterValue() {
@@ -335,6 +335,7 @@
               <aside class="ai-assistant-sidebar">
                 <button type="button" class="ai-assistant-back" data-ai-back aria-label="Back">← Back</button>
                 <button type="button" class="ai-assistant-new" data-ai-new aria-label="New chat" title="New chat">＋ New chat</button>
+                ${/Electron\//i.test(navigator.userAgent) ? '<a class="ai-assistant-new" href="/northstar-development" target="_blank" rel="noopener">Develop NorthStar</a>' : ''}
                 <label class="ai-assistant-section-label">Chats</label>
                 <div class="ai-assistant-history" data-ai-history></div>
                 <details class="ai-assistant-sidebar-group"><summary>Projects</summary>
@@ -349,18 +350,23 @@
                 <div class="ai-assistant-conversation-head">
 
                   <div class="ai-assistant-conversation-title"><span data-ai-active-title>NEW CHAT</span><span data-ai-active-project></span></div>
-                  <label class="ai-assistant-model-picker">Model<select class="ai-assistant-model-select" data-ai-model aria-label="Model" disabled><option value="">Loading models…</option></select></label>
+
                 </div>
                 <div class="ai-assistant-log" data-ai-log>
-                  <div class="ai-assistant-msg system">Ask about events, outages, market prices, or the operational snapshot.</div>
+                  <div class="ai-assistant-msg system">Ask about NorthStar or describe a change to the dashboard.</div>
                 </div>
                 <div class="ai-assistant-compose">
-                  <details class="ai-assistant-attach"><summary aria-label="Add an attachment" title="Add an attachment">＋</summary><div class="ai-assistant-attach-menu"><button type="button" data-ai-pick="image">Add photos</button><button type="button" data-ai-pick="file">Add files</button></div></details>
-                  <input data-ai-input type="text" placeholder="Ask AGENT…" aria-label="Ask AGENT">
+                  <textarea data-ai-input rows="2" placeholder="Ask about NorthStar or describe a change…" aria-label="Ask AGENT"></textarea>
+                  <div class="ai-composer-tools"><details class="ai-assistant-attach"><summary aria-label="Add an attachment" title="Add an attachment">＋</summary><div class="ai-assistant-attach-menu"><button type="button" data-ai-pick="image">Add photos</button><button type="button" data-ai-pick="file">Add files</button></div></details>
+
                   <input data-ai-files type="file" accept="image/*" multiple hidden><input data-ai-files-doc type="file" multiple hidden>
-                  <button type="button" data-ai-voice aria-label="Start voice input" title="Start voice input">🎙</button>
+                  <label class="ai-assistant-model-picker"><select class="ai-assistant-model-select" data-ai-model aria-label="Model" disabled><option value="">Loading models…</option></select></label>
+                  <label><select class="ai-assistant-model-select" data-ai-effort aria-label="Reasoning depth"><option value="">Loading options…</option></select></label>
+                  <span class="ai-composer-space"></span>
+                  <button type="button" data-ai-voice aria-label="Start voice input" title="Start voice input"><svg aria-hidden="true" width="21" height="24" viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="16" rx="5"/><path d="M3 14a9 9 0 0 0 18 0M12 23v3"/></svg></button>
                   ${settingsMarkup()}
-                  <button type="button" data-ai-send>SEND</button>
+                  <button type="button" data-ai-send aria-label="Send" title="Send (Enter)">↑</button>
+                  </div>
                 </div>
               </section>
             </div>
@@ -415,7 +421,7 @@
         this.inputNode.placeholder = names ? `Attached: ${names}` : 'Ask AGENT…';
       }));
       this.inputNode?.addEventListener('keydown', event => {
-        if (event.key === 'Enter') {
+        if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
           event.preventDefault();
           this.ask();
         }
@@ -481,9 +487,14 @@
       const historyNode = this.menuNode?.querySelector('[data-ai-history]');
       if (historyNode) {
         const chats = this.workspace.conversations.filter(item => !item.archived && (!this.projectId || item.projectId === this.projectId));
+        const spinner = '<span class="ai-chat-spinner" role="status" aria-label="Working"></span>';
         historyNode.innerHTML = chats.length
-          ? chats.map(item => `<div class="ai-assistant-chat-row"><button type="button" data-conversation="${esc(item.id)}" title="${esc(item.title)}" class="ai-assistant-chat ${item.id === this.conversationId ? 'active' : ''}">${esc(item.title)}</button><button type="button" data-ai-archive data-conversation="${esc(item.id)}" class="ai-assistant-archive-action" aria-label="Archive ${esc(item.title)}" title="Archive chat">↓</button></div>`).join('')
+          ? chats.map(item => `<div class="ai-assistant-chat-row"><button type="button" data-conversation="${esc(item.id)}" title="${esc(item.title)}" class="ai-assistant-chat ${item.id === this.conversationId ? 'active' : ''}">${this.busy && item.id === this.conversationId ? spinner : ''}${esc(item.title)}</button><button type="button" data-ai-archive data-conversation="${esc(item.id)}" class="ai-assistant-archive-action" aria-label="Archive ${esc(item.title)}" title="Archive chat">↓</button></div>`).join('')
           : '<div class="ai-assistant-history-empty">No saved chats yet.</div>';
+      }
+      if (historyNode && this.busy && !this.conversationId) {
+        if (!historyNode.querySelector('[data-conversation]')) historyNode.textContent = '';
+        historyNode.insertAdjacentHTML('afterbegin', '<div class="ai-assistant-chat"><span class="ai-chat-spinner" role="status" aria-label="Working"></span>New chat</div>');
       }
       const archivedNode = this.menuNode?.querySelector('[data-ai-archived]');
       if (archivedNode) {
@@ -533,14 +544,14 @@
       this.requestGeneration += 1;
       this.requestController?.abort();
       this.requestController = null;
+      if (this.busy) setAssistantThinking(false);
       this.busy = false;
-      setAssistantThinking(false);
       if (this.sendNode) this.sendNode.disabled = false;
       this.conversationId = null;
       this.model = savedModel() || this.aiStatus?.defaultModel || this.model;
       this.reasoningEffort = savedReasoningEffort() || this.aiStatus?.defaultReasoningEffort || 'medium';
       this.updateSettingsControls();
-      this.logNode.innerHTML = '<div class="ai-assistant-msg system">New chat ready. Ask about operator-visible records; citations are required.</div>';
+      this.logNode.innerHTML = '<div class="ai-assistant-msg system">New chat ready. Ask about NorthStar.</div>';
       this.renderWorkspace();
       this.inputNode?.focus();
     }
@@ -657,6 +668,7 @@
       const controller = new AbortController();
       this.requestController = controller;
       this.busy = true;
+      this.renderWorkspace();
       setAssistantThinking(true);
       if (this.sendNode) this.sendNode.disabled = true;
       this.appendMessage('user', question);
@@ -691,6 +703,27 @@
           return;
         }
         this.appendAnswer(payload);
+        for (const proposal of payload.proposals || []) {
+          const review = document.createElement('details');
+          const heading = document.createElement('summary');
+          heading.textContent = 'Review edit to ' + proposal.path;
+          const diff = document.createElement('pre');
+          diff.textContent = 'Remove\n' + proposal.before + '\n\nReplace with\n' + proposal.after;
+          const apply = document.createElement('button');
+          apply.textContent = 'Apply to checkout';
+          apply.onclick = async () => {
+            apply.disabled = true;
+            try {
+              const result = await fetch('/api/ai/query', {method:'POST', headers:{'Content-Type':'application/json'},
+                body:JSON.stringify({action:'applySourceEdit', proposalId:proposal.id})});
+              const data = await result.json();
+              if (!result.ok) throw new Error(data.error || 'Edit failed');
+              apply.textContent = 'Applied';
+            } catch (error) { apply.disabled = false; this.appendMessage('system', error.message); }
+          };
+          review.append(heading, diff, apply);
+          this.logNode.append(review);
+        }
         window.dispatchEvent(new CustomEvent('northstar-ai-answer'));
         await this.loadWorkspace();
       } catch (error) {
@@ -700,6 +733,7 @@
       } finally {
         if (generation === this.requestGeneration) {
           this.busy = false;
+          this.renderWorkspace();
           this.requestController = null;
           setAssistantThinking(false);
           if (this.sendNode) this.sendNode.disabled = false;

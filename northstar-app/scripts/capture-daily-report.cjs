@@ -31,10 +31,13 @@ async function fitForecast(crop) {
     for(const e of row.children)if(!cards.slice(0,5).includes(e))e.style.setProperty('display','none','important');
     for(const card of cards.slice(0,5)) {
       // Compact report tiles without scaling down forecast text or artwork.
-      const width=100;
-      for(const [k,v] of Object.entries({'box-sizing':'border-box','padding-left':'6px','padding-right':'6px',width:width+'px','min-width':width+'px',flex:'0 0 '+width+'px',height:'auto','max-height':'none',overflow:'visible'}))card.style.setProperty(k,v,'important');
+      for(const group of [card,...card.querySelectorAll('div')]) {
+        for(const [key,value] of Object.entries({'row-gap':'2px','justify-content':'flex-start','min-height':'0','padding-block':'1px','margin-block':'0'})) group.style.setProperty(key,value,'important');
+      }
+      const width=86;
+      for(const [k,v] of Object.entries({'box-sizing':'border-box','padding-left':'2px','padding-right':'2px',width:width+'px','min-width':width+'px',flex:'0 0 '+width+'px',height:'auto','max-height':'none',overflow:'visible'}))card.style.setProperty(k,v,'important');
     }
-    for(const [k,v] of Object.entries({display:'flex','flex-wrap':'nowrap',width:'max-content','max-width':'none',height:'auto','max-height':'none',overflow:'visible',transform:'none',padding:'8px'}))row.style.setProperty(k,v,'important');
+    for(const [k,v] of Object.entries({display:'flex','flex-wrap':'nowrap',width:'max-content','max-width':'none',height:'auto','max-height':'none',overflow:'visible',transform:'none',padding:'1px',gap:'1px'}))row.style.setProperty(k,v,'important');
     row.dataset.northstarForecastCrop='true';
     // Release carousel clipping all the way to the document, preserving provider content.
     for(let e=row.parentElement;e;e=e.parentElement){
@@ -65,6 +68,38 @@ async function fitForecast(crop) {
     });
   });
   if(!good)throw Error('Forecast crop does not contain five complete cards');
+  // Clip each day after its last precipitation value, including rain or snow
+  // amounts when present. Use text bounds so container padding stays outside.
+  await row.evaluate(element=>{
+    // Pin the crop above the provider's sticky header during screenshot capture.
+    for(let ancestor=element.parentElement;ancestor;ancestor=ancestor.parentElement){
+      ancestor.style.setProperty('z-index','2147483647','important');
+      ancestor.style.setProperty('isolation','auto','important');
+    }
+    for(const [key,value] of Object.entries({position:'fixed',top:'0',left:'0','z-index':'2147483647','background-color':'#172437'}))
+      element.style.setProperty(key,value,'important');
+    const top=element.getBoundingClientRect().top;
+    const cards=[...element.children].filter(card=>getComputedStyle(card).display!=='none');
+    const bottoms=cards.map(card=>{
+      const walker=document.createTreeWalker(card,NodeFilter.SHOW_TEXT);
+      let bottom=0;
+      while(walker.nextNode()){
+        const text=walker.currentNode;
+        if(!/\d\s*(?:%|mm\b|cm\b)/i.test(text.textContent))continue;
+        const range=document.createRange();
+        range.selectNodeContents(text);
+        const rect=range.getBoundingClientRect();
+        if(rect.height && rect.width)bottom=Math.max(bottom,rect.bottom);
+      }
+      if(!bottom)throw Error('Forecast precipitation value missing');
+      return bottom;
+    });
+    cards.forEach((card,index)=>{
+      const inset=Math.max(0,card.getBoundingClientRect().bottom-bottoms[index]-2);
+      card.style.setProperty('clip-path',`inset(0 0 ${inset}px 0)`,'important');
+    });
+    element.dataset.precipHeight=String(Math.ceil(Math.max(...bottoms)-top)+2);
+  });
   return row;
 }
 async function capture(page, target, file) {
@@ -123,7 +158,11 @@ async function capture(page, target, file) {
   await page.waitForTimeout(800);
   if (cities.has(target.id)) {
     const row=await fitForecast(crop);
-    await row.screenshot({path:file,animations:'disabled',timeout:20000});
+    const clip=await row.evaluate(element=>{
+      const rect=element.getBoundingClientRect();
+      return {x:rect.left,y:rect.top,width:rect.width,height:Number(element.dataset.precipHeight)};
+    });
+    await page.screenshot({path:file,clip,animations:'disabled',timeout:20000});
   } else {
     await crop.evaluate(e=>{
       e.style.setProperty('max-height','none','important');

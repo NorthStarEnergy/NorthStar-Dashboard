@@ -14,13 +14,19 @@ function createDashboardWindow(url) {
   win.setMenu(null);
   const view = new WebContentsView({webPreferences:{contextIsolation:true,nodeIntegration:false,sandbox:true}});
   win.contentView.addChildView(view);
+  win.on('app-command', (event, command) => {
+    const history = view.webContents.navigationHistory;
+    if (command === 'browser-backward' && history.canGoBack()) history.goBack();
+    if (command === 'browser-forward' && history.canGoForward()) history.goForward();
+  });
   win.dashboardView = view;
   const resize = () => {const [width,height]=win.getContentSize();view.setBounds({x:0,y:HEIGHT,width,height:Math.max(0,height-HEIGHT)});};
   win.on('resize',resize);resize();
   const trusted = () => {try{return new URL(view.webContents.getURL()).origin===new URL(url).origin;}catch{return false;}};
   const invoke = code => {if(trusted())void view.webContents.executeJavaScript(code).catch(()=>{});};
   const menu = Menu.buildFromTemplate([
-    {label:'User profile',submenu:[{label:'Change avatar',click:()=>invoke("document.querySelector('.ns-shared-avatar')?.click()")}]},
+    {label:'Develop NorthStar', click: () => require('./development.cjs').openDevelopment()},
+      {label:'User profile',submenu:[{label:'Change avatar',click:()=>invoke("document.querySelector('.ns-shared-avatar')?.click()")}]},
     {label:'Chat',click:()=>invoke('window.NorthStarSharedChat?.open()')},
     {type:'separator'},
     {label:'Reload dashboard',accelerator:'CmdOrCtrl+R',click:()=>view.webContents.reload()},
@@ -39,7 +45,7 @@ function createDashboardWindow(url) {
   view.webContents.on('did-finish-load',()=>{
     if(trusted())void view.webContents.insertCSS('body .app>aside .brand>.ns-account-menu{display:none!important} body .app>aside .brand.brand-home:has(>.ns-account-menu){grid-template-columns:26px minmax(0,1fr)!important}').catch(()=>{});
   });
-  view.webContents.setWindowOpenHandler(({url:target})=>{if(/^https?:\/\//i.test(target))void shell.openExternal(target);return {action:'deny'};});
+  view.webContents.setWindowOpenHandler(({url:target})=>{if(target===new URL('/northstar-development',url).href){require('./development.cjs').openDevelopment();return {action:'deny'};}if(/^https?:\/\//i.test(target))void shell.openExternal(target);return {action:'deny'};});
   view.webContents.on('before-input-event',(event,input)=>{
     if(input.type!=='keyDown')return;
     if((input.control||input.meta)&&input.key.toLowerCase()==='r'){event.preventDefault();view.webContents.reload();}

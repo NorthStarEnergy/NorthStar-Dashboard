@@ -180,7 +180,7 @@ def collect(report_date,reading_timezone='America/New_York',fetch=None,now=None)
         except Exception as exc:item.update(status='error',message=str(exc)[:220])
         if row in (9,10):item['mappingNote']='Workbook site alias must be checked before automatic workbook writeback.'
         if usgs:item['mappingNote']='00065 gauge height; preserve workbook stage offsets and conversion.'
-        age(item,now);items.append(item)
+        item['pulledAt']=datetime.now(UTC).isoformat();age(item,now);items.append(item)
     for cell,station,label in CLIMATE+QC:
         item=result(cell,label+' precipitation',station);item.update(unit='mm',requestedAt=now.isoformat())
         try:
@@ -221,7 +221,7 @@ def collect(report_date,reading_timezone='America/New_York',fetch=None,now=None)
             if item['status']=='missing':item['message']='No published daily precipitation found in the source search'
         except Exception as exc:item.update(status='error',message=str(exc)[:220])
         if cell=='D20':item['mappingNote']='Workbook Rouyn/LaSarre alias requires review.'
-        age(item,now);items.append(item)
+        item['pulledAt']=datetime.now(UTC).isoformat();age(item,now);items.append(item)
     item=result('D21','Timmins precipitation','Timmins Weatherstats daily');item.update(unit='mm',requestedAt=now.isoformat(),sourceUrl='https://timmins.weatherstats.ca/data/precipitation-daily.json',periodNote='Latest published completed daily total, not instantaneous precipitation.')
     try:
         data=json.loads(fetch(item['sourceUrl']));timmins_value(data,previous) # Validate product and units even when rows are absent.
@@ -236,7 +236,7 @@ def collect(report_date,reading_timezone='America/New_York',fetch=None,now=None)
             if value is not None or str(flag).lower() in ('t','trace'):
                 item.update(value=value,quality=flag,sourceDate=d.isoformat(),status='collected' if value is not None else 'trace');break
     except Exception as exc:item.update(status='error',message=str(exc)[:220])
-    age(item,now);items.append(item)
+    item['pulledAt']=datetime.now(UTC).isoformat();age(item,now);items.append(item)
     item=result('D26','Rainy River water temperature','05PC021');item.update(unit='°C',requestedAt=now.isoformat(),periodNote='Latest published temperature in the provider 30-day query. Provider timestamps use fixed EST.')
     try:
         axes=json.loads(fetch('https://wateroffice.ec.gc.ca/services/real_time_graph_axes/json/inline?station_id=05PC021'))
@@ -252,7 +252,7 @@ def collect(report_date,reading_timezone='America/New_York',fetch=None,now=None)
         if point:item.update(value=point['value'],status='collected',observedAt=point['at'].isoformat(),quality='Not quality controlled by provider')
         else:item['message']='No valid temperature found in the provider 30-day query'
     except Exception as exc:item.update(status='error',message=str(exc)[:220])
-    age(item,now);items.append(item);items.append(raft_source(day,fetch=fetch,now=now))
+    item['pulledAt']=datetime.now(UTC).isoformat();age(item,now);items.append(item);raft=raft_source(day,fetch=fetch,now=now);raft['pulledAt']=datetime.now(UTC).isoformat();items.append(raft)
     items.extend(result(cell,label,message=reason,status_override='blocked') for cell,label,reason in BLOCKED)
     for item in items:
         if 'status_override' in item:item['status']=item.pop('status_override')

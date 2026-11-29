@@ -44,10 +44,10 @@
     const panel=document.createElement('section');
     panel.className='research-report-capture';
     panel.setAttribute('aria-label','Daily report numbers & screenshots');
-    panel.innerHTML='<div><strong>Daily report numbers & screenshots</strong><p>Pull public report readings, 10 weather forecasts and 3 flow graphs.</p></div><div class="research-report-actions"><button type="button" data-report-capture disabled>Pull daily report now</button><a href="daily-report-automation.html" target="_blank" rel="noopener noreferrer">View numbers &amp; downloads ↗</a></div><p data-report-status role="status" aria-live="polite">Checking report service…</p>';
+    panel.innerHTML='<div><strong>Daily report numbers & screenshots</strong><p>Pull public report readings, 10 weather forecasts and 3 flow graphs.</p></div><div class="research-report-actions"><button type="button" data-report-capture disabled>Generate Excel report</button><a href="daily-report-automation.html" target="_blank" rel="noopener noreferrer">View numbers &amp; downloads ↗</a></div><p data-report-status role="status" aria-live="polite">Checking report service…</p>';
     root.querySelector('.research-header').after(panel);
     const button=panel.querySelector('[data-report-capture]'),status=panel.querySelector('[data-report-status]');
-    let timer,requesting=false;
+    let timer,requestedRun=null,requesting=false;
     const active=run=>['queued','running'].includes(run?.state);
     async function request(route,post=false) {
       const response=await fetch('/api/daily-report/'+route,{credentials:'same-origin',cache:'no-store',...(post?{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}:{})});
@@ -59,26 +59,35 @@
     function poll(){clearTimeout(timer);timer=setTimeout(()=>{if(panel.isConnected)refresh();},5000);}
     async function refresh() {
       try {
-        const data=await request('status'),run=data.runs.find(active)||data.runs[0];
+        const data=await request('status'),run=data.runs.find(r=>r.id===requestedRun)||data.runs.find(active)||data.runs[0];
         button.disabled=requesting||!data.configured||active(run);
-        button.textContent=active(run)?'Pulling daily report…':'Pull daily report now';
+        button.textContent=active(run)?'Pulling daily report…':'Generate Excel report';
         if(!data.configured){status.textContent='Report template is not configured. Open numbers & downloads for setup status.';return;}
         if(active(run)){status.textContent='Collecting report numbers, weather screenshots and flow graphs. This can take several minutes.';poll();return;}
         if(!run){status.textContent='Ready to pull report numbers and all 13 images.';return;}
         const detail=await request('run?id='+encodeURIComponent(run.id));
+        if(requestedRun===run.id){
+          requestedRun=null;
+          if(detail.files?.includes('operator-report.xlsx')){
+            const link=document.createElement('a');
+            link.href='/api/daily-report/file?id='+encodeURIComponent(run.id)+'&name=operator-report.xlsx';
+            link.download='NorthStar-operator-'+run.day+'.xlsx';
+            panel.append(link);link.click();link.remove();
+          }
+        }
         const count=(detail.captures||[]).filter(c=>c.status==='captured').length;
         const fields=detail.inputs?.fields||[];
           const collected=fields.filter(f=>['collected','trace'].includes(f.status)).length;
           status.textContent=collected+'/'+fields.length+' public readings available · '+count+'/13 images captured · '+run.day+'. '+
           (['failed','interrupted'].includes(run.state)?'Run '+run.state+'. '+(run.error||'Try again.'):
           count===13?'All screenshots are available. Open numbers & downloads to review.':'Some images are unavailable. Open numbers & downloads for details, or try again.');
-      }catch(error){button.disabled=false;button.textContent='Pull daily report now';status.textContent=error.message;}
+      }catch(error){button.disabled=false;button.textContent='Generate Excel report';status.textContent=error.message;}
     }
     button.addEventListener('click',async()=>{
       if(requesting)return;
       requesting=true;clearTimeout(timer);button.disabled=true;button.textContent='Pulling daily report…';status.textContent='Starting daily report collection…';
-      try{await request('refresh',true);requesting=false;await refresh();}
-      catch(error){requesting=false;button.disabled=false;button.textContent='Pull daily report now';status.textContent=error.message;}
+      try{requestedRun=(await request('refresh',true)).id;requesting=false;await refresh();}
+      catch(error){requesting=false;button.disabled=false;button.textContent='Generate Excel report';status.textContent=error.message;}
     });
     refresh();
   }

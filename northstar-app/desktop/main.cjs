@@ -43,9 +43,15 @@ function createWindow() {
     contextIsolation: true, nodeIntegration: false, sandbox: true,
   } });
   mainWindow.contentView.addChildView(dashboard);
+  mainWindow.on('app-command', (event, command) => {
+    const history = dashboard.webContents.navigationHistory;
+    if (command === 'browser-backward' && history.canGoBack()) history.goBack();
+    if (command === 'browser-forward' && history.canGoForward()) history.goForward();
+  });
   teams = new TeamsPane(mainWindow, dashboard);
   sharepoint = new SharePointPane(mainWindow, dashboard);
   dashboard.webContents.setWindowOpenHandler(({ url }) => {
+    if (url === LIVE_ORIGIN + '/northstar-development') { require('./development.cjs').openDevelopment(); return {action:'deny'}; }
     if (isTeamsUrl(url)) { teams.open(url); return { action: "deny" }; }
     if (isLiveUrl(url)) return { action: "allow", overrideBrowserWindowOptions: {
       resizable: true, minimizable: true, maximizable: true,
@@ -72,6 +78,7 @@ function createWindow() {
   });
   Menu.setApplicationMenu(Menu.buildFromTemplate([
     { label: "\u2630", submenu: [
+      {label:'Develop NorthStar', click: () => require('./development.cjs').openDevelopment()},
       { label: "Refresh Dashboard", accelerator: "CmdOrCtrl+R", click: () => dashboard.webContents.reloadIgnoringCache() },
       { label: "Full Screen", role: "togglefullscreen" },
       { label: "Build View", submenu: [
