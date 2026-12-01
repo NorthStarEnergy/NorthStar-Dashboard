@@ -45,7 +45,7 @@ html body.ns-ai-mode.ns-ai-mode .layout-toolbar{display:none!important}
 
 html body .app > aside #sideNav > :is(#operatorBookMenu, #nsSectionModuleMenu, #buildViewV3Menu, div, details) :is(button:not(.ns-tree-toggle), a),
 html body .app > aside #sideNav > div summary {
-  font: 700 calc(16px * var(--ns-font-scale, 1))/1.25 Arial, sans-serif !important;
+  font: 700 calc(11px * var(--ns-font-scale, 1))/1.25 Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: normal !important;
 }

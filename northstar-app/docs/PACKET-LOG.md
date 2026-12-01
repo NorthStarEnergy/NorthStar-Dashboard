@@ -1,3 +1,7 @@
+## 20261201-compact-submenu-text
+
+Reduced sidebar submenu text to 11 px across both views. [Release notes](packets/2026-12-01-compact-submenu-text.md).
+
 ## 20261128-simulator-ratings
 
 Updated equipment ratings and modeled feeder loading in both switching trainers. See the [release notes](packets/2026-11-28-simulator-ratings.md).
