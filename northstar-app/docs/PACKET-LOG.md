@@ -1,3 +1,7 @@
+## 20261205-outage-island-meters
+
+The [Outage Manager trainer](packets/2026-12-05-outage-island-meters.md) now checks island survival, trips affected units and shows electrical readings directly on the one-line.
+
 ## 20261128-simulator-ratings
 
 Updated equipment ratings and modeled feeder loading in both switching trainers. See the [release notes](packets/2026-11-28-simulator-ratings.md).

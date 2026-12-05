@@ -38,6 +38,15 @@
 .ot-wire-hit:focus-visible,.ot-network .ot-wire-hit:focus-visible{stroke:#d9f6ff88;outline:none}
 .ot circle.ot-wire.live{fill:var(--contact-closed)}.ot circle.ot-wire.dead{fill:var(--contact-open)}
 .ot [data-northstar-symbol=generator] circle.ot-wire{fill:#14232d}
+.ot [data-unit-state=Islanded] [data-northstar-symbol=generator] .node-shape{stroke:#c4c9cf}
+.ot [data-unit-state=Islanded] [data-northstar-symbol=generator] circle.node-shape{fill:#545b64}
+.ot b[data-unit-state=Islanded]{color:#39424d;background:#e1e4e8;padding:2px 5px;border-radius:4px}
+.ot b[data-unit-state=Tripped]{color:var(--dead)}
+.ot .ot-probe{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:3px 18px;padding:6px 10px;background:#203442;color:#f1f6fa;font:13px Consolas,monospace}
+.ot .ot-probe strong{color:#bde7ff}
+.ot-status .ot-strip{max-height:45vh;overflow:auto}
+.ot .ot-bus{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.ot .ot-scroll .ot-bus{white-space:nowrap}
 .ot [data-inspect-node],.ot .ot-drawing [role=button],.ot .ot-drawing [role=button] *{cursor:pointer}
 .ot .ot-drawing.ot-box-drag,.ot .ot-drawing.ot-box-drag *{cursor:crosshair!important}
 .ot .ot-drawing:not(.boxing):not(.panning){cursor:default}

@@ -39,7 +39,28 @@ const row=(cells)=>'<tr>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
 const table=(labels,body)=>'<div class="ot-scroll"><table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>';
 const button=(label,attrs)=>'<button type="button" class="btn" '+attrs+'>'+html(label)+'</button>';
 const deviceBtn=d=>button(faceLabel(d),'data-device="'+html(d.equipmentId)+'"');
-const meterState=n=>{const b=reading?.buses[n];return '<button type="button" data-inspect-node="'+html(n)+'" class="ot-bus '+liveClass(b)+'">'+html(n)+' · '+stateName(b)+' · '+fmt(b?.kv)+' kV</button>';};
+const voltageText=b=>fmt(b?.kv,3)+' kV · '+fmt(b?.hz)+' Hz';
+const meterState=n=>{const b=reading?.buses[n];return '<button type="button" data-inspect-node="'+html(n)+'" class="ot-bus '+liveClass(b)+'">'+html(n)+' · '+stateName(b)+' · '+voltageText(b)+'</button>';};
+const amperes=(pq,b)=>!pq||!b?null:b.kv?1000*Math.hypot(...pq)/(Math.sqrt(3)*b.kv):0;
+function sourceMeter(d){
+  const id=d.equipmentId,b=reading?.buses[d.terminals[0].nodeId];
+  const pq=reading?(reading.supply[id]||[0,0]):null,mva=pq&&Math.hypot(...pq);
+  const cause=engine.causes[run.electrical.tripped[id]];
+  const state=cause?'Tripped':!reading?'Unknown':!reading.supply[id]?'Offline':b.source===grid.equipmentId?'Grid':'Islanded';
+  return {b,pq,mva,amps:amperes(pq,b),pf:mva>1e-6?Math.abs(pq[0])/mva:null,state,cause};
+}
+function unitEvents(before,result,attemptedClose){
+  const messages=[];
+  for(const d of units){
+    const id=d.equipmentId,n=d.terminals[0].nodeId,cause=result.electrical.tripped[id];
+    if(cause&&(cause!==before?.electrical.tripped[id]||attemptedClose===d.parameters.breaker))
+      messages.push(id+' · Tripped · '+engine.causes[cause]+' · '+d.parameters.breaker+' open');
+    else if(result.supply[id]&&stateName(result.buses[n])==='Island'&&stateName(before?.buses[n])!=='Island')
+      messages.push(id+' · Islanded · '+voltageText(result.buses[n]));
+  }
+  messages.forEach(log);
+  return messages.join(' / ');
+}
 const incident=new Map(model.nodes.map(({nodeId})=>[nodeId,model.equipment.filter(d=>d.type!=='bus'&&d.terminals.some(t=>t.nodeId===nodeId))]));
 const position=d=>d.initialState.lockout?'reset':typeof run.electrical.closed[d.equipmentId]==='boolean'?(run.electrical.closed[d.equipmentId]?'closed':'open'):'unknown';
 const positionText=d=>({closed:'Closed',open:'Open',reset:'Manual reset required',unknown:'Position unavailable'})[position(d)];
@@ -70,6 +91,8 @@ function blocked(d,closing){
   if(closing && d.parameters.generatorRef && held(d.parameters.generatorRef))return 'Generator release condition has not been met.';
   if(closing){
     if(!reading)return 'Resolve the power-flow error before closing.';
+    const unit=devices.get(d.parameters.generatorRef);
+    if(unit&&!reading.buses[unit.parameters.bus]?.source)return 'Station bus is dead. Restore a supply before closing the unit breaker.';
     const [a,b]=d.terminals.map(t=>reading.buses[t.nodeId].source);
     if(a && b && a!==b)return 'Independent energized islands. Synchronizing transients are outside this model.';
   }
@@ -80,35 +103,37 @@ function pulse(d,closing){
   if(reason || run.electrical.closed[id]===closing){log(id+' · command declined · '+(reason||'Already in requested position'));return;}
   moving=id;log(id+' · '+(closing?'close':'trip')+' pulse');
   setTimeout(()=>{
-    const before=run;
-    run=structuredClone(run);
-    run.electrical.closed[id]=closing; moving=null;calculate();
-    remember('model',id+(closing?' close':' trip'),before,run);
-    log(id+' · '+(closing?'closed':'open')+' indication');renderCurrent?.();
+    const next=structuredClone(run);
+    moving=null;
+    next.electrical.closed[id]=closing;
+    try{
+      const result=engine.solve(model,next.electrical,run.electrical);
+      next.electrical=result.electrical;
+      remember('model',id+(closing?' close':' trip'),run,next);
+      log(id+' · '+(next.electrical.closed[id]?'closed':'open')+' indication');
+      result.action={id,events:unitEvents(reading,result,closing?id:null)};
+      reading=result;run=next;solveError='';
+    }catch(e){solveError=id+' · Operation not applied. '+e.message;log(solveError);}
+    renderCurrent?.();
   },closing?d.parameters.closeDelayMs:d.parameters.openDelayMs);
 }
 function renderMeters(){
   const sourceRows=[grid,...units].map(d=>{
-    const id=d.equipmentId, n=d.terminals[0].nodeId, b=reading?.buses[n];
-    const pq=reading?(reading.supply[id]||[0,0]):null;
-    const mva=pq?Math.hypot(...pq):null;
-    const amps=pq?(b.kv?1000*mva/(Math.sqrt(3)*b.kv):0):null;
-    const online=d===grid||run.electrical.closed[d.parameters.breaker];
-    const overload=d!==grid&&pq&&(Math.abs(pq[0])>d.parameters.ratedMW+1e-6||mva>d.parameters.ratedMVA+1e-6);
-    return row([deviceBtn(d),overload?'Above model rating':online?'Online':'Offline',fmt(b?.kv,3),fmt(pq?.[0],3),fmt(pq?.[1],3),fmt(mva,3),fmt(amps,1),fmt(mva?Math.abs(pq[0])/mva:null,3)]);
+    const {b,pq,mva,amps,pf,state,cause}=sourceMeter(d);
+    return row([deviceBtn(d),'<b data-unit-state="'+state+'">'+state+'</b>',fmt(b?.kv,3),fmt(b?.hz),fmt(pq?.[0],3),fmt(pq?.[1],3),fmt(mva,3),fmt(amps,1),fmt(pf,3),cause||'']);
   }).join('');
   const busRows=model.nodes.map(({nodeId:n})=>{
     const b=reading?.buses[n];
-    const netA=b?(b.kv?1000*Math.hypot(...b.injection)/(Math.sqrt(3)*b.kv):0):null;
+    const netA=amperes(b?.injection,b);
     return row([meterState(n),fmt(b?.pu,4),fmt(b?.angle),fmt(b?.load[0],3),fmt(b?.load[1],3),fmt(b?.injection[0],3),fmt(b?.injection[1],3),fmt(netA,1)]);
   }).join('');
   const lineRows=branches.map(d=>{
     const m=reading?.meters[d.equipmentId],[a,b]=d.terminals.map(t=>t.nodeId);
     return row([deviceBtn(d),meterState(a),meterState(b),fmt(m?.from?.[0],3),fmt(m?.from?.[1],3),fmt(m?.to?.[0],3),fmt(m?.to?.[1],3),fmt(m?.fromA,1),fmt(m?.toA,1),fmt(m?.from&&m?.to?(m.from[0]-m.to[0])*1000:null,2)]);
   }).join('');
-  return '<h2>Source meters</h2>'+table(['Source','State','kV','MW','Mvar','MVA','A','|PF|'],sourceRows)+
+  return '<h2>Source meters</h2><p>Simulated steady-state values. Frequency is undefined on a dead terminal (—).</p>'+table(['Source','State','kV','Hz','MW','Mvar','MVA','A','|PF|','Trip cause'],sourceRows)+
     '<h2>Bus and terminal meters</h2><p>Injection is generation minus served load at this node. Angles use the local island reference.</p>'+
-    table(['Terminal / kV','pu','Angle (°)','Load MW','Load Mvar','Net MW','Net Mvar','Net A'],busRows)+
+    table(['Terminal / kV / Hz','pu','Angle (°)','Load MW','Load Mvar','Net MW','Net Mvar','Net A'],busRows)+
     '<h2>Line, transformer and switch meters</h2><p>Positive flow runs from the first terminal to the second. Parallel ideal contacts can have an indeterminate current split (—).</p>'+
     table(['Device','From','To','From MW','From Mvar','To MW','To Mvar','From A','To A','Loss kW'],lineRows);
 }
@@ -157,10 +182,17 @@ function loadSetup(data){
   for(const d of units){
     const id=d.equipmentId,[p,q]=saved.electrical.generation[id],par=d.parameters;
     out.generation[id]=[number(p,0,par.ratedMW),number(q,-par.maxMvar,par.maxMvar)];
+    const cause=saved.electrical.tripped?.[id];
+    if(cause!=null){
+      if(typeof cause!=='string'||!Object.hasOwn(engine.causes,cause)||out.closed[par.breaker])throw Error('Invalid unit trip state.');
+      out.tripped[id]=cause;
+    }
     s.delay[id]=number(saved.delay[id]??0,0,86400);s.hold[id]=flag(saved.hold[id]??false);
   }
   const result=engine.solve(model,out);
+  s.electrical=result.electrical;
   run=s;reading=result;solveError='';start=Date.now();journal=[];log('Starting setup loaded');
+  unitEvents(null,result);
   undoStack.length=redoStack.length=0;
 }
 export async function mount(root,embeddedDrawing){
@@ -174,7 +206,7 @@ export async function mount(root,embeddedDrawing){
     button('Undo','data-history="undo" aria-keyshortcuts="Control+Z Meta+Z"')+' '+
     button('Redo','data-history="redo" aria-keyshortcuts="Control+Y Control+Shift+Z Meta+Shift+Z"')+'</div></details>';
   root.innerHTML='<div class="ot"><header class="ot-head"><h1>Trainer</h1><select aria-label="Trainer view">'+tabs.map(t=>'<option>'+t+'</option>').join('')+'</select>'+
-    '<details class="ot-status"><summary>Indications</summary><div><div class="ot-strip"></div><p>Conductors · Green energized, red dead, amber unknown</p><p>Contacts · Green closed, red open, magenta reset or unavailable</p></div></details>'+controlsMenu+
+    '<details class="ot-status"><summary>Indications</summary><div><p>Units · Green on grid, grey running islanded, red offline or tripped</p><p>Conductors · Green energized, red dead, amber unknown</p><p>Contacts · Green closed, red open, magenta reset or unavailable</p><div class="ot-strip"></div></div></details>'+controlsMenu+
     '<span class="ot-clock"></span>'+button('Pop out','data-pop title="Open switching window"')+'</header>'+
     '<p class="ot-error" role="alert"></p><div class="ot-view"></div>'+
     '<dialog aria-labelledby="ot-face-title"><header><h2 id="ot-face-title"></h2>'+button('×','data-dismiss aria-label="Close faceplate"')+'</header><div class="ot-face"></div></dialog></div>';
@@ -290,10 +322,10 @@ export async function mount(root,embeddedDrawing){
   }
   function drawBus(nodeId){
     const b=reading?.buses[nodeId],base=nodes.get(nodeId).nominalKVLL;
-    const amps=b?(b.kv?1000*Math.hypot(...b.injection)/(Math.sqrt(3)*b.kv):0):null;
+    const amps=amperes(b?.injection,b);
     dlg.querySelector('h2').textContent=nodeId;
     face.innerHTML='<p class="ot-subtitle">'+(busNames.includes(nodeId)?'Bus':'Terminal')+' · '+fmt(base,base%1?1:0)+' kV nominal · '+(b?.source?'Energized · ':'')+stateName(b)+'</p>'+
-      metrics([['Voltage',fmt(b?.kv,3)+' kV'],['Per unit',fmt(b?.pu,4)+' pu'],['Phase angle',fmt(b?.angle)+'°'],['Net current',fmt(amps,1)+' A'],
+      metrics([['Voltage',fmt(b?.kv,3)+' kV'],['Frequency',fmt(b?.hz)+' Hz'],['Per unit',fmt(b?.pu,4)+' pu'],['Phase angle',fmt(b?.angle)+'°'],['Net current',fmt(amps,1)+' A'],
         ['Served load',fmt(b?.load[0],3)+' MW / '+fmt(b?.load[1],3)+' Mvar'],['Net injection',fmt(b?.injection[0],3)+' MW / '+fmt(b?.injection[1],3)+' Mvar']])+connectionDiagram(nodeId);
   }
   function equipmentDetails(d){
@@ -325,8 +357,10 @@ export async function mount(root,embeddedDrawing){
     }
     if(d.type==='line'){const [r,x]=run.electrical.lines[d.equipmentId];items.push(['Series R / X',r+' / '+x+' pu']);}
     if(d.type==='generator'||d.type==='grid_source'){
-      const pq=reading?.supply[d.equipmentId];
-      if(pq)items.push(['Output',fmt(pq[0],3)+' MW / '+fmt(pq[1],3)+' Mvar']);
+      const {b,pq,amps,mva,pf,state,cause}=sourceMeter(d);
+      items.unshift(['State',state+(cause?' · '+cause:'')],['Terminal',voltageText(b)],
+        ['Output',fmt(pq?.[0],3)+' MW / '+fmt(pq?.[1],3)+' Mvar'],['Current',fmt(amps,1)+' A'],
+        ['Apparent power',fmt(mva,3)+' MVA'],['Power factor |PF|',fmt(pf,3)]);
     }
     const terms=d.terminals.map(({nodeId},i)=>{
       const end=i?'to':'from',flow=m?.[end];
@@ -350,9 +384,11 @@ export async function mount(root,embeddedDrawing){
       const id=d.equipmentId,closed=run.electrical.closed[id],reason=blocked(d,!closed);
       const label=moving===id?'Travelling':positionText(d);
       const expanded=face.querySelector('.ot-device-details')?.open;
+      const events=!moving&&reading?.action?.id===id?reading.action.events:'';
       face.innerHTML='<div class="ot-position" data-position="'+position(d)+'"><svg aria-hidden="true" viewBox="-36 -36 72 72"></svg><div><b>'+html(d.type.replaceAll('_',' '))+'</b><span>'+label+'</span></div></div>'+
         (d.controlBlocked?'':'<div class="actions">'+[false,true].map(action=>button(action?'Close':'Trip','data-command="'+Number(action)+'" '+(action===closed||blocked(d,action)?'disabled':''))).join('')+'</div>')+
         (reason?'<p class="ot-reason">'+html(reason)+'</p>':'')+
+        (events?'<p role="status">'+html(events)+'</p>':'')+
         '<details class="ot-device-details" '+(expanded?'open':'')+'><summary>Equipment and meters</summary>'+equipmentDetails(d)+'</details>';
       const symbol=template?.glyph?.cloneNode(true);
       const svg=face.querySelector('svg');
@@ -398,7 +434,8 @@ export async function mount(root,embeddedDrawing){
       const d=devices.get(model.drawingBindings[g.dataset.device]);if(!d)continue;
       if(!symbols.has(d.equipmentId))symbols.set(d.equipmentId,{name:g.querySelector('[data-device-label=primary]')?.textContent,glyph:g.querySelector('[data-northstar-symbol]')?.cloneNode(true)});
       const b=reading?.buses[d.terminals[0]?.nodeId];
-      const st=engine.contact(d)?positionText(d):d.controlBlocked?'Unresolved':stateName(b);
+      const st=d.type==='generator'?sourceMeter(d).state:engine.contact(d)?positionText(d):d.controlBlocked?'Unresolved':stateName(b);
+      if(d.type==='generator')g.dataset.unitState=st;
       const operable=engine.contact(d)&&!d.controlBlocked;
       g.classList.toggle('ot-operable',operable);
       g.setAttribute('aria-label',faceLabel(d)+' · '+st+' · '+(operable?'Switch controls':'Inspect'));
@@ -587,13 +624,26 @@ export async function mount(root,embeddedDrawing){
       }
     }
   }
+  let lastProbe;
+  function probe(id,node=false){
+    const bar=view.querySelector('.ot-probe'),d=node?null:devices.get(id),m=d&&reading?.meters[id];
+    const n=d?d.terminals[0]?.nodeId:nodes.has(id)?id:null;
+    if(!bar||!n)return;
+    lastProbe={station,id,node};
+    const b=reading?.buses[n],src=d&&(d===grid||d.type==='generator')?sourceMeter(d):null;
+    const pq=src?src.pq:m?m.from:b?.injection;
+    const label=src?src.state:m?(engine.contact(d)?positionText(d)+' · ':'')+'From '+n:stateName(b)+' · Net';
+    bar.innerHTML='<strong>'+html(id)+' · '+html(label)+'</strong><span>'+voltageText(b)+'</span><span>'+
+      fmt(pq?.[0],3)+' MW · '+fmt(pq?.[1],3)+' Mvar · '+fmt(amperes(pq,b),1)+' A</span>';
+  }
   function board(resetView=false){
     if(resetView)camera=null;
     const activeIds=new Set(model.layouts[station]?.positions.filter(([kind])=>kind==='branch').map(([,id])=>id));
     view.innerHTML='<div class="ot-tools"><select aria-label="Station">'+['',...stations].map(s=>'<option value="'+s+'" '+(s===station?'selected':'')+'>'+(s||'Complex overview')+'</option>').join('')+'</select>'+
       '<select aria-label="Device picker"></select><span class="ot-lens">'+
       button('−','data-scale="0.75" aria-label="Zoom out"')+button('+','data-scale="1.333333" aria-label="Zoom in"')+button('Fit','data-fit title="Fit drawing"')+'</span></div>'+
-      '<div class="ot-drawing" tabindex="0" aria-label="Station drawing"></div>';
+      '<div class="ot-drawing" tabindex="0" aria-label="Station drawing"></div>'+
+      '<div class="ot-probe" aria-label="Simulated readings" title="Point to or focus equipment for readings. Select it to inspect all terminals."></div>';
     const picker=view.querySelector('[aria-label="Device picker"]');
     view.querySelector('[aria-label="Station"]').onchange=e=>changeStation(e.target.value);
     const drawing=view.querySelector('.ot-drawing');drawing.innerHTML=artwork||'<p>Loading drawing…</p>';
@@ -630,7 +680,16 @@ export async function mount(root,embeddedDrawing){
     picker.innerHTML='<option value="">Select device…</option>'+[...devices.values()].filter(d=>(d.terminals.length||d.controlBlocked)&&(!station||activeIds.has(d.equipmentId))).map(d=>'<option value="'+html(d.equipmentId)+'">'+html(faceLabel(d))+'</option>').join('');
     host.querySelector('.ot-strip').innerHTML=busNames.map(meterState).join('');
     indicate();
-    picker.onchange=e=>{if(picker.value)showFace(picker.value,picker);picker.value='';};
+    const defaultMeter={'Island Falls':'IS-B1','Twin Falls':'TF-B1','Iroquois Falls':'IR-B1'}[station]||grid.equipmentId;
+    if(!resetView&&lastProbe?.station===station)probe(lastProbe.id,lastProbe.node);
+    else probe(defaultMeter);
+    const showReading=e=>{
+      const g=e.target.closest('[data-model-device],[data-device],[data-inspect-node]');
+      if(g)probe(g.dataset.modelDevice||model.drawingBindings[g.dataset.device]||g.dataset.inspectNode,Boolean(g.dataset.inspectNode));
+    };
+    drawing.addEventListener('pointerover',showReading);
+    drawing.addEventListener('focusin',showReading);
+    picker.onchange=e=>{if(picker.value){probe(picker.value);showFace(picker.value,picker);}picker.value='';};
   }
   function instructor(){
     const previousTarget=view.querySelector('.ot-settings [name=target]')?.value;
@@ -638,7 +697,7 @@ export async function mount(root,embeddedDrawing){
       '<form class="ot-settings"><label>Equipment or load point<select name="target">'+
       [grid,...units,...model.equipment.filter(d=>d.type==='line')].map(d=>'<option value="d:'+html(d.equipmentId)+'">'+html(faceLabel(d))+'</option>').join('')+
       model.nodes.map(n=>'<option value="n:'+n.nodeId+'">'+n.nodeId+' · bus demand</option>').join('')+'</select></label><div class="ot-fields"></div><button class="primary">Apply settings</button> <output role="status"></output></form>'+
-      '<details><summary>Model and measurement basis</summary><p>Balanced three-phase AC steady state, fixed nominal transformer ratios, constant-power loads and series R + jX on a '+model.assumptions.baseMVA+' MVA base. No line charging or transient model. The source fixture supplies reactance only, so resistance starts at zero. Grid and islands use nominal 60 Hz. A connected generator follows its MW/Mvar setting on-grid. In an island one unit sets voltage and balances the remaining load and losses. Its calculated output can exceed its rating.</p><p>52G switching represents a ready, synchronized unit. Instructor holds and release times control its availability. Transformer taps stay fixed. Initial demand is zero where the source supplies no load.</p><p>'+html(model.fidelity.limitations.map(note=>note.split('; simulation only')[0]).join(' '))+'</p></details>';
+      '<details><summary>Model and measurement basis</summary><p>Balanced three-phase AC steady state, fixed nominal transformer ratios, constant-power loads and series R + jX on a '+model.assumptions.baseMVA+' MVA base. No line charging or transient model. The source fixture supplies reactance only, so resistance starts at zero. The grid holds 60 Hz and connected units follow dispatch. After loss of the last grid feed, positive MW demand is required. One unit sets island voltage. Units share changes from dispatch by governor droop (MW) and reactive capability (Mvar), including losses. Frequency is the steady-state droop estimate.</p><p>Reverse power or excess MW, Mvar or MVA trips the affected unit. An island trips if voltage fails to converge, leaves 0.90–1.10 pu or frequency leaves 57.5–62.5 Hz. These are illustrative training limits. Relay timing and actual plant settings are outside this model.</p><p>A trip opens 52G. Restore an energized bus and explicitly close 52G to return a ready, synchronized unit to service. Instructor holds and release times still apply. Transformer taps stay fixed. Initial demand is zero where the source supplies no load.</p><p>'+html(model.fidelity.limitations.map(note=>note.split('; simulation only')[0]).join(' '))+'</p></details>';
     view.insertAdjacentHTML('beforeend','<section class="ot-saved"><h3>Practice setup</h3>'+button('Save setup file','data-save')+'<label>Start from setup file <input type="file" accept=".json,application/json" data-load></label><output role="status"></output></section>');
     const setup=view.querySelector('.ot-saved'),status=setup.querySelector('output');
     setup.querySelector('[data-save]').onclick=()=>{
@@ -684,12 +743,19 @@ export async function mount(root,embeddedDrawing){
         if(form.elements.hold.checked!==Boolean(next.hold[id]))next.hold[id]=form.elements.hold.checked;
       }}
       try{
+        if(moving)throw Error('Wait for the returned indication.');
         const result=engine.solve(model,s);
+        next.electrical=result.electrical;
         if(JSON.stringify(run)!==JSON.stringify(next)){
           remember('model',id+' settings',run,next);historyControls();
         }
+        const previous=reading;
         reading=result;run=next;solveError='';host.querySelector('.ot-error').textContent='';
+        host.querySelector('.ot-strip').innerHTML=busNames.map(meterState).join('');
+        if(dlg.open)drawFace();
         log(id+' · instructor updated '+Array.from(new FormData(form)).filter(([k])=>k!=='target').map(([k,v])=>k+'='+v).join(', '));form.querySelector('output').textContent='Applied';
+        const events=unitEvents(previous,result);
+        if(events)form.querySelector('output').textContent+=' · '+events;
       }
       catch(err){form.querySelector('output').textContent=err.message+' Inputs were not applied.';}
     };

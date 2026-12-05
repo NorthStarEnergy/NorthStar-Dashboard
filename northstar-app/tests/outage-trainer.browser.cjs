@@ -227,6 +227,46 @@ const {chromium}=require('playwright');
       assert.ok(await page.locator('[data-history=undo]').isDisabled());
       assert.ok(await page.locator('[data-history=redo]').isDisabled());
       await page.getByLabel('Trainer view').selectOption('Metering');assert.ok((await page.locator('tbody tr').filter({hasText:'TF-B1 · Grid'}).allTextContents()).some(t=>t.includes('1.250')));
+      const tab=page.getByLabel('Trainer view');
+      await tab.selectOption('Instructor');
+      await page.locator('select[name=target]').selectOption('n:IS-B1');
+      await demand.fill('2');await page.getByLabel('Load (Mvar)').fill('0.5');
+      await page.getByRole('button',{name:'Apply settings'}).click();
+      await tab.selectOption('One-line');
+      const unit=overview.locator('g[data-device="IS-G1"]');
+      async function trip(target){
+        await picker.selectOption(target);
+        await face.getByRole('button',{name:'Trip',exact:true}).click();
+        await face.locator('[data-yes]').click();
+        await face.locator('.ot-position[data-position=open]').waitFor();
+      }
+      await trip('IS-L1-HV');
+      assert.ok((await face.innerText()).includes('IS-G1 · Islanded'));
+      assert.ok(await close.isDisabled(),'Cannot parallel independent live sources');
+      await face.locator('[data-dismiss]').click();
+      assert.equal(await color(unit.locator('circle')),'rgb(196, 201, 207)');
+      await unit.focus();
+      const probe=await page.locator('.ot-probe').innerText();
+      for(const value of ['Islanded','12.500 kV','59.76 Hz','2.000 MW','0.500 Mvar','95.2 A'])assert.ok(probe.includes(value),probe);
+      await trip(id);
+      assert.ok((await face.innerText()).includes('Unit breaker opened'));
+      assert.ok(await close.isDisabled(),'A dead bus blocks generator close');
+      await page.keyboard.press('Control+z');
+      assert.equal(await unit.getAttribute('data-unit-state'),'Islanded');
+      await face.locator('[data-dismiss]').click();
+      await tab.selectOption('Instructor');
+      await page.locator('select[name=target]').selectOption('n:IS-B1');
+      await demand.fill('0');await page.getByRole('button',{name:'Apply settings'}).click();
+      assert.ok((await page.locator('form output').innerText()).includes('Tripped'));
+      const savedTrip=page.waitForEvent('download');await page.locator('[data-save]').click();
+      await page.locator('[data-load]').setInputFiles(await (await savedTrip).path());
+      await page.getByText('New session started.',{exact:true}).waitFor();
+      await tab.selectOption('One-line');
+      assert.equal(await unit.getAttribute('data-unit-state'),'Tripped');
+      assert.equal(await genContact.getAttribute('data-position'),'open');
+      assert.equal(await color(unit.locator('circle')),'rgb(255, 111, 119)');
+      await unit.focus();
+      assert.ok((await page.locator('.ot-probe').innerText()).includes('0.000 kV · — Hz'));
     }
     await verify();
     if(process.argv[2]){
